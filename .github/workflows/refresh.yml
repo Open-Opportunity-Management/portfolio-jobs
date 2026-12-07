@@ -1,0 +1,61 @@
+name: Refresh job board
+
+on:
+  schedule:
+    - cron: "17 14 * * *"   # every day at 14:17 UTC (about 6–7am Pacific)
+  workflow_dispatch:         # adds a "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - companies.csv
+      - manual_jobs.csv
+      - scrapers.json
+      - scripts/**
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-job-board
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install browser for reading career pages
+        run: |
+          pip install "playwright==1.49.1"
+          python -m playwright install --with-deps chromium
+
+      - name: Run tests
+        run: python -m unittest discover tests
+
+      - name: Collect jobs
+        id: build
+        continue-on-error: true
+        run: python scripts/build_jobs.py
+
+      - name: Publish updated jobs
+        run: |
+          git config user.name "job-board-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jobs.json
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "Refresh jobs $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Flag feeds that failed
+        if: steps.build.outcome == 'failure'
+        run: |
+          echo "::error::One or more company feeds failed. The board was still updated with every other company. See the 'Collect jobs' step above for which company and why."
+          exit 1
