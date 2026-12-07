@@ -23,7 +23,6 @@ SAVED = {
     "https://www.heru.app/careers/": "heru.html",
     "https://www.afriex.com/careers": "afriex.html",
     "https://zoefinancial.com/careers": "zoe.html",
-    "https://www.esusurent.com/careers": "esusu.html",
 }
 
 
@@ -108,30 +107,26 @@ class ScraperTests(unittest.TestCase):
                          ["Social Media and Email Marketing Specialist", "Marketing Analyst"])
         self.assertEqual(jobs[1]["location"], "Bogotá, Colombia")
 
-    def test_esusu_waits_for_late_loading_jobs(self):
-        jobs = self.jobs("Esusu")
-        self.assertEqual(len(jobs), 2)
-        self.assertEqual(jobs[0]["remote"], "yes")
-
 
 class FallbackTests(unittest.TestCase):
     def test_failed_scrape_uses_spreadsheet_rows_and_is_flagged(self):
         def fake_scrape(companies, _route=None):
             ok = ([{"title": "Example role", "url": "https://example.com/job", "location": ""}], "")
-            return {c: ((None, "Page timed out") if c == "Lumu" else ok) for c in companies}
+            return {c: ((None, "Page timed out") if c == "Heru" else ok) for c in companies}
 
         with mock.patch.object(scrapers, "scrape", side_effect=fake_scrape), \
-             mock.patch.object(bj, "get_json", side_effect=OSError("offline")):
+             mock.patch.object(bj, "get_json", side_effect=OSError("offline")), \
+             mock.patch.object(bj, "OUT_JSON", ROOT / "tests" / "no-previous-board.json"):
             jobs, status = bj.build()
-        lumu = [s for s in status if s["company"] == "Lumu" and s["source"] == "scrape"][0]
-        self.assertFalse(lumu["ok"])
-        self.assertTrue(any(j["company"] == "Lumu" and j["source"] == "manual" for j in jobs))
+        heru = [s for s in status if s["company"] == "Heru" and s["source"] == "scrape"][0]
+        self.assertFalse(heru["ok"])
+        self.assertTrue(any(j["company"] == "Heru" and j["source"] == "manual" for j in jobs))
         # A company that scraped fine doesn't also show its old spreadsheet rows.
         self.assertFalse(any(j["company"] == "Ellis" and j["source"] == "manual" for j in jobs))
 
 
 SAVED_COMPANIES = ["Measured", "Emerge Career", "Ellis", "Lumu", "OnTop",
-                   "Heru", "Afriex", "Zoe Financial", "Esusu"]
+                   "Heru", "Afriex", "Zoe Financial"]
 
 if __name__ == "__main__":
     unittest.main()

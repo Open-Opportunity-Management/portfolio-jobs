@@ -98,7 +98,8 @@ class BuildTests(unittest.TestCase):
         import scrapers
         no_scrape = lambda companies, _route=None: {c: (None, "skipped in test") for c in companies}
         with mock.patch.object(bj, "get_json", side_effect=fake_get_json), \
-             mock.patch.object(scrapers, "scrape", side_effect=no_scrape):
+             mock.patch.object(scrapers, "scrape", side_effect=no_scrape), \
+             mock.patch.object(bj, "OUT_JSON", ROOT / "tests" / "no-previous-board.json"):
             jobs, status = bj.build()
         ok = [s for s in status if s["ok"] and s["source"] == "greenhouse"]
         bad = [s for s in status if not s["ok"]]
@@ -110,6 +111,98 @@ class BuildTests(unittest.TestCase):
         info = {"company": "Acme"}
         self.assertIsNone(bj.make_job(info, {"title": "X", "url": "mailto:jobs@acme.com"}, "manual"))
         self.assertIsNotNone(bj.make_job(info, {"title": "X", "url": "https://acme.com/jobs"}, "manual"))
+
+
+class NewSourceTests(unittest.TestCase):
+    def test_esusu_feed(self):
+        jobs = bj.parse_esusu(load("esusu.json"), "b5e3689c-100a-472f-a2ad-4409cf300896")
+        self.assertEqual(len(jobs), 2)
+        self.assertEqual(jobs[0]["team"], "Revenue Operations")
+        self.assertEqual(jobs[1]["team"], "Finance")
+        self.assertEqual(jobs[1]["location"], "United States; Philippines")
+        self.assertEqual(jobs[0]["url"], "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896"
+                                         "/job-details/673d6a56-2342-483d-b261-a5e12be2e425/overview")
+        self.assertEqual(jobs[1]["posted"], "2026-11-16")
+
+    def test_retry_then_success_on_429(self):
+        import urllib.error
+        calls = []
+
+        def fake_urlopen(req, timeout=None):
+            calls.append(1)
+            if len(calls) == 1:
+                raise urllib.error.HTTPError(req.full_url, 429, "Too Many Requests", {"Retry-After": "0"}, None)
+            class R:
+                def __enter__(self): return self
+                def __exit__(self, *a): return False
+                def read(self): return b'{"ok": true}'
+            return R()
+
+        with mock.patch.object(bj.urllib.request, "urlopen", side_effect=fake_urlopen), \
+             mock.patch.object(bj.time, "sleep"):
+            self.assertEqual(bj.get_json("https://example.com/x"), {"ok": True})
+        self.assertEqual(len(calls), 2)
+
+    def test_workday_falls_back_to_browser_when_refused(self):
+        import urllib.error
+        import scrapers
+        refused = urllib.error.HTTPError("u", 429, "Too Many Requests", {}, None)
+        page = {"total": 1, "jobPostings": [{"title": "Care Manager", "externalPath": "/job/NY/Care-Manager_R-1",
+                                              "locationsText": "New York"}]}
+        with mock.patch.object(bj, "get_json", side_effect=refused), \
+             mock.patch.object(scrapers, "browser_json_fetcher", return_value=lambda payload: page):
+            jobs = bj.fetch_workday("cityblockhealth", workday_site="wd1/CityblockExternalCareerSite")
+        self.assertEqual(jobs[0]["title"], "Care Manager")
+
+
+class CarryOverTests(unittest.TestCase):
+    def _build_with_previous(self, prev_payload):
+        import scrapers
+        import tempfile, os
+        tmp = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False)
+        json.dump(prev_payload, tmp); tmp.close()
+        ok_scrape = lambda companies, _route=None: {c: ([{"title": "Role", "url": "https://x.test/" + c}], "")
+                                                     for c in companies}
+
+        def feeds(url, data=None, headers=None, retries=3):
+            if "paystand" in url:
+                raise OSError("feed down")
+            if "esusurent" in url:
+                return {"data": []}
+            if "myworkdayjobs" in url:
+                return {"total": 0, "jobPostings": []}
+            if "greenhouse" in url:
+                return {"jobs": []}
+            if "lever.co" in url or "breezy" in url:
+                return []
+            return {"jobs": []}
+
+        try:
+            with mock.patch.object(bj, "OUT_JSON", Path(tmp.name)), \
+                 mock.patch.object(bj, "get_json", side_effect=feeds), \
+                 mock.patch.object(scrapers, "scrape", side_effect=ok_scrape):
+                return bj.build()
+        finally:
+            os.unlink(tmp.name)
+
+    def test_recent_failure_keeps_last_good_jobs(self):
+        from datetime import date, timedelta
+        yesterday = (date.today() - timedelta(days=1)).isoformat()
+        prev = {"jobs": [{"company": "Paystand", "title": "Account Executive", "url": "https://p.test/1",
+                          "source": "greenhouse"}],
+                "status": [{"company": "Paystand", "source": "greenhouse", "ok": True, "last_success": yesterday}]}
+        jobs, status = self._build_with_previous(prev)
+        p = [s for s in status if s["company"] == "Paystand"][0]
+        self.assertTrue(p.get("carried_over"))
+        self.assertTrue(any(j["company"] == "Paystand" for j in jobs))
+
+    def test_old_failure_is_not_carried(self):
+        prev = {"jobs": [{"company": "Paystand", "title": "AE", "url": "https://p.test/1", "source": "greenhouse"}],
+                "status": [{"company": "Paystand", "source": "greenhouse", "ok": True, "last_success": "2020-01-01"}]}
+        jobs, status = self._build_with_previous(prev)
+        p = [s for s in status if s["company"] == "Paystand"][0]
+        self.assertFalse(p.get("carried_over"))
+        self.assertFalse(any(j["company"] == "Paystand" for j in jobs))
 
 
 if __name__ == "__main__":

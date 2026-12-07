@@ -19,8 +19,10 @@ import csv
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -29,20 +31,32 @@ MANUAL_CSV = ROOT / "manual_jobs.csv"
 OUT_JSON = ROOT / "docs" / "jobs.json"
 
 TIMEOUT = 30
-USER_AGENT = "PortfolioJobBoard/1.0"
+USER_AGENT = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+              "Chrome/124.0 Safari/537.36 PortfolioJobBoard/1.0")
+CARRY_OVER_DAYS = 3  # keep a company's last good jobs this long if its source fails
 
 
 # --------------------------------------------------------------------------- #
 # HTTP helper
 # --------------------------------------------------------------------------- #
-def get_json(url: str, data: dict | None = None):
+def get_json(url: str, data: dict | None = None, headers: dict | None = None, retries: int = 3):
+    """GET (or POST when data is given) and parse JSON. Retries politely when a site
+    says it's busy (HTTP 429) or has a temporary server error."""
     body = json.dumps(data).encode() if data is not None else None
-    headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
+    h = {"User-Agent": USER_AGENT, "Accept": "application/json", "Accept-Language": "en-US,en;q=0.9"}
     if body:
-        headers["Content-Type"] = "application/json"
-    req = urllib.request.Request(url, data=body, headers=headers, method="POST" if body else "GET")
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+        h["Content-Type"] = "application/json"
+    h.update(headers or {})
+    for attempt in range(retries + 1):
+        req = urllib.request.Request(url, data=body, headers=h, method="POST" if body else "GET")
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == retries:
+                raise
+            wait = exc.headers.get("Retry-After")
+            time.sleep(min(int(wait), 120) if wait and wait.isdigit() else 10 * (attempt + 1) ** 2)
 
 
 # --------------------------------------------------------------------------- #
@@ -193,12 +207,26 @@ def fetch_workday(account: str, workday_site: str = "", **_):
     pod, site = workday_site.split("/", 1)
     host = f"https://{account}.{pod}.myworkdayjobs.com"
     api = f"{host}/wday/cxs/{account}/{site}/jobs"
+    site_url = f"{host}/{site}"
+    try:
+        return _workday_pages(api, site_url, lambda payload: get_json(
+            api, payload, headers={"Origin": host, "Referer": site_url}))
+    except urllib.error.HTTPError as exc:
+        if exc.code not in (403, 429):
+            raise
+        # Workday sometimes refuses plain requests from cloud servers. Load the
+        # careers site in a real browser and ask for the jobs from there instead.
+        import scrapers
+        return _workday_pages(api, site_url, scrapers.browser_json_fetcher(site_url, api))
+
+
+def _workday_pages(api: str, site_url: str, post) -> list[dict]:
     out, offset, total = [], 0, None
     while True:
-        page = get_json(api, {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": ""})
+        page = post({"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": ""})
         if total is None:
             total = page.get("total", 0)  # Workday only reports the total on the first page
-        batch = parse_workday(page, f"{host}/{site}")
+        batch = parse_workday(page, site_url)
         out.extend(batch)
         offset += 20
         if not batch or offset >= total or offset > 1000:
@@ -206,7 +234,31 @@ def fetch_workday(account: str, workday_site: str = "", **_):
     return out
 
 
+def parse_esusu(payload, board_id: str) -> list[dict]:
+    names = {"USA": "United States", "Esusu, Inc": "United States"}
+    jobs = []
+    for j in payload.get("data", []):
+        locs = [names.get(l, l) for l in j.get("locations") or []]
+        team = (j.get("teams") or j.get("departments") or [""])[0]
+        jobs.append(dict(
+            title=j.get("title", ""),
+            location="; ".join(locs),
+            remote="yes",  # Esusu is fully remote
+            team=team,
+            url=f"https://jobs.deel.com/{board_id}/job-details/{j.get('id')}/overview",
+            posted=_date(j.get("created_at")),
+        ))
+    return jobs
+
+
+def fetch_esusu(account: str, **_):
+    return parse_esusu(get_json("https://resident-api.esusurent.com/v1/careers/jobs",
+                                headers={"Origin": "https://www.esusurent.com",
+                                         "Referer": "https://www.esusurent.com/careers"}), account)
+
+
 ADAPTERS = {
+    "esusu": fetch_esusu,
     "greenhouse": fetch_greenhouse,
     "lever": fetch_lever,
     "ashby": fetch_ashby,
@@ -296,6 +348,7 @@ def build() -> tuple[list[dict], list[dict]]:
     company_info = {c["company"]: c for c in companies}
 
     # Companies read from their own career pages (rules in scrapers.json).
+    # Companies whose live source worked; their spreadsheet rows are only a backup.
     scraped_ok: set[str] = set()
     to_scrape = [c for c in companies if c.get("ats", "").lower() == "scrape"]
     if to_scrape:
@@ -332,11 +385,40 @@ def build() -> tuple[list[dict], list[dict]]:
                 made = [j for j in (make_job(c, r, ats) for r in raw_jobs) if j]
                 jobs.extend(made)
                 entry["jobs"] = len(made)
+                scraped_ok.add(c["company"])  # spreadsheet rows for it are backup only
             except Exception as exc:  # one broken feed must not break the whole board
                 entry.update(ok=False, error=f"{type(exc).__name__}: {exc}"[:300])
         status.append(entry)
         flag = "OK " if entry["ok"] else "ERR"
         print(f"{flag} {c['company']:<32} {ats:<10} {entry['jobs']:>3} {entry['error']}")
+
+    # Safety net: if a company's source failed today but worked recently, keep its
+    # jobs from the last good refresh instead of dropping them from the board.
+    today = datetime.now(timezone.utc).date()
+    prev = {}
+    if OUT_JSON.exists():
+        try:
+            prev = json.loads(OUT_JSON.read_text(encoding="utf-8"))
+        except ValueError:
+            prev = {}
+    prev_success = {e["company"]: e.get("last_success", "") for e in prev.get("status", [])
+                    if e.get("source") != "manual"}
+    for entry in status:
+        if entry["ok"]:
+            entry["last_success"] = today.isoformat()
+            continue
+        last = prev_success.get(entry["company"], "")
+        entry["last_success"] = last
+        if not last or today - datetime.fromisoformat(last).date() > timedelta(days=CARRY_OVER_DAYS):
+            continue
+        old_jobs = [j for j in prev.get("jobs", [])
+                    if j["company"] == entry["company"] and j.get("source") != "manual"]
+        if old_jobs:
+            jobs.extend(old_jobs)
+            entry["carried_over"] = True
+            entry["jobs"] = len(old_jobs)
+            scraped_ok.add(entry["company"])  # don't also show its spreadsheet rows
+            print(f"    {entry['company']}: kept {len(old_jobs)} jobs from {last} while its source is down")
 
     manual_counts: dict[str, int] = {}
     for row in read_csv(MANUAL_CSV):
@@ -378,10 +460,15 @@ def main() -> int:
         "status": status,
     }
     OUT_JSON.write_text(json.dumps(payload, indent=1, ensure_ascii=False), encoding="utf-8")
-    failures = [s for s in status if not s["ok"]]
+    failures = [s for s in status if not s["ok"] and not s.get("carried_over")]
+    covered = [s for s in status if s.get("carried_over")]
     print(f"\nWrote {len(jobs)} jobs from {payload['company_count']} companies to {OUT_JSON.relative_to(ROOT)}")
+    if covered:
+        print(f"\n{len(covered)} source(s) failed today but their recent jobs are still shown:")
+        for s in covered:
+            print(f"  - {s['company']} (last worked {s['last_success']}): {s['error']}")
     if failures:
-        print(f"\n{len(failures)} feed(s) failed:")
+        print(f"\n{len(failures)} source(s) failed:")
         for s in failures:
             print(f"  - {s['company']}: {s['error']}")
         # Non-zero exit makes GitHub email the repo owner. The workflow publishes

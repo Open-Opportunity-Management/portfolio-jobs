@@ -60,13 +60,5 @@
     "location": "p",
     "location_index": 1,
     "link": "page"
-  },
-  "Esusu": {
-    "url": "https://www.esusurent.com/careers",
-    "wait_for": "a[href*='jobs.deel.com']",
-    "cards": "a[href*='jobs.deel.com'][href*='job-details']",
-    "title": "h3",
-    "link": ":self",
-    "default_remote": "yes"
   }
 }

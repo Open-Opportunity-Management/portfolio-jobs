@@ -69,10 +69,51 @@ def scrape(companies: list[str], _route=None) -> dict[str, tuple[list[dict] | No
             try:
                 page.goto(rule["url"], wait_until="networkidle", timeout=45000)
                 page.wait_for_timeout(int(rule.get("settle_ms", 1500)))
-                results[company] = (extract_from_page(page, rule), "")
+                jobs = extract_from_page(page, rule)
+                note = ""
+                if not jobs:  # say what the page showed, e.g. a security check
+                    title = page.title()[:80]
+                    text = " ".join(page.inner_text("body").split())[:120]
+                    note = f'Found 0 jobs. Page title: "{title}". Page starts: "{text}"'
+                results[company] = (jobs, note)
             except Exception as exc:
                 results[company] = (None, f"{type(exc).__name__}: {exc}"[:300])
             finally:
                 page.close()
         browser.close()
     return results
+
+
+def browser_json_fetcher(site_url: str, api_url: str):
+    """Return post(payload) -> JSON that sends the request from inside a real browser
+    tab on site_url. Used when a site refuses plain requests from cloud servers."""
+    import atexit
+    from playwright.sync_api import sync_playwright
+
+    pw = sync_playwright().start()
+    browser = pw.chromium.launch()
+    page = browser.new_context(user_agent=USER_AGENT, locale="en-US").new_page()
+    page.goto(site_url, wait_until="networkidle", timeout=60000)
+
+    def close():
+        try:
+            browser.close()
+            pw.stop()
+        except Exception:
+            pass
+    atexit.register(close)
+
+    def post(payload: dict):
+        result = page.evaluate(
+            """async ([url, body]) => {
+                 const r = await fetch(url, {method: 'POST', body: JSON.stringify(body),
+                   headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}});
+                 return {status: r.status, text: await r.text()};
+               }""",
+            [api_url, payload],
+        )
+        if result["status"] != 200:
+            raise RuntimeError(f"Browser request refused (HTTP {result['status']})")
+        return json.loads(result["text"])
+
+    return post
