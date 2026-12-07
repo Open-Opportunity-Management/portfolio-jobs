@@ -1,0 +1,72 @@
+{
+  "_about": "How to read jobs from career pages that have no hiring-system feed. Each rule uses CSS selectors; see README > Scraped companies.",
+  "Emerge Career": {
+    "url": "https://www.ycombinator.com/companies/emerge-career/jobs",
+    "kind": "yc"
+  },
+  "Measured": {
+    "url": "https://www.ycombinator.com/companies/measured/jobs",
+    "kind": "yc"
+  },
+  "Ellis": {
+    "url": "https://www.ellis.ai/careers",
+    "cards": "a[href*='/careers/']",
+    "title": "h4",
+    "location": ":scope > span",
+    "location_index": 1
+  },
+  "Lumu": {
+    "url": "https://lumu.io/careers/",
+    "cards": "article.type-career",
+    "title": ".elementor-post__title",
+    "link": ".elementor-post__title a"
+  },
+  "OnTop": {
+    "url": "https://www.getontop.com/open-roles",
+    "cards": ".or-item",
+    "title": ".or-card-title",
+    "team": ".or-team",
+    "location": ".or-remote",
+    "link": "a.or-view"
+  },
+  "Heru": {
+    "url": "https://www.heru.app/careers/",
+    "cards": "div:has(> a[href='#aplicar']):has(p.font-semibold)",
+    "title": "p.font-semibold",
+    "team": "span",
+    "location": "p.text-sm",
+    "location_regex": [
+      "·\\s*(.+)$"
+    ],
+    "link": "page",
+    "link_hash": "#aplicar"
+  },
+  "Afriex": {
+    "url": "https://www.afriex.com/careers",
+    "cards": ".job-dropdown, a.job-details-new",
+    "title": "h3.job-title-new",
+    "location": ".job-meta, .country-text-career",
+    "location_regex": [
+      "Location:\\s*([^|]+)",
+      "\\|\\s*([^|]+)$"
+    ],
+    "link": "self_or_page"
+  },
+  "Zoe Financial": {
+    "url": "https://zoefinancial.com/careers",
+    "within": "#open-positions",
+    "cards": "[data-highlight='true']",
+    "title": "p",
+    "location": "p",
+    "location_index": 1,
+    "link": "page"
+  },
+  "Esusu": {
+    "url": "https://www.esusurent.com/careers",
+    "wait_for": "a[href*='jobs.deel.com']",
+    "cards": "a[href*='jobs.deel.com'][href*='job-details']",
+    "title": "h3",
+    "link": ":self",
+    "default_remote": "yes"
+  }
+}

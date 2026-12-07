@@ -1,0 +1,5 @@
+{"apiVersion":"1","jobs":[
+{"title":"Business Operations Manager (NY or SF)","location":"New York City","secondaryLocations":[{"location":"San Francisco","address":{"postalAddress":{"addressRegion":"California","addressCountry":"United States","addressLocality":"San Francisco"}}}],"department":"Operations","team":"Operations","isRemote":false,"workplaceType":"OnSite","isListed":true,"jobUrl":"https://jobs.ashbyhq.com/eightsleep/ab0c84db-dcee-4f4a-9096-a6ea88b62a44","publishedAt":"2024-05-16T16:05:04.731+00:00"},
+{"title":"Senior Embedded Software Engineer","location":"San Francisco","secondaryLocations":[],"department":"Software Engineering","team":"Software Engineering","isRemote":false,"workplaceType":"OnSite","isListed":true,"jobUrl":"https://jobs.ashbyhq.com/eightsleep/ad48addf-a96e-4633-9d73-a0a49f086f1d","publishedAt":"2026-02-20T23:29:24.114+00:00"},
+{"title":"Hidden test role","location":"Remote","isRemote":true,"workplaceType":"Remote","isListed":false,"jobUrl":"https://jobs.ashbyhq.com/eightsleep/hidden","publishedAt":"2026-01-01T00:00:00Z"}
+]}
