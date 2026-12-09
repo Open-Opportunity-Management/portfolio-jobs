@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:49:58Z",
+ "updated": "2026-12-09T14:28:58Z",
  "job_count": 229,
  "company_count": 23,
  "jobs": [
@@ -3082,10 +3082,9 @@
    "company": "Esusu",
    "source": "esusu",
    "jobs": 6,
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_success": "2026-12-07",
-   "carried_over": true
+   "ok": true,
+   "error": "",
+   "last_success": "2026-12-09"
   },
   {
    "company": "Finix",
