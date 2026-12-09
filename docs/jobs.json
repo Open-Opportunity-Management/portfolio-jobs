@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T22:50:41Z",
- "job_count": 228,
+ "updated": "2026-12-09T00:49:58Z",
+ "job_count": 229,
  "company_count": 23,
  "jobs": [
   {
@@ -475,8 +475,8 @@
    "company": "Cityblock Health",
    "website": "http://cityblock.com",
    "sector": "People Ops",
-   "title": "Bilingual RN Care Manager- Bronx, NY, $5K Sign-ON!",
-   "location": "Bronx MIC Touchdown (NY)",
+   "title": "Bilingual RN Care Manager- $5K Sign-ON!",
+   "location": "4 Locations",
    "workplace": "",
    "team": "",
    "function": "Other",
@@ -644,6 +644,19 @@
    "company": "Cityblock Health",
    "website": "http://cityblock.com",
    "sector": "People Ops",
+   "title": "Manager, Market Performance",
+   "location": "USA",
+   "workplace": "",
+   "team": "",
+   "function": "Other",
+   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/USA/Manager--Market-Performance_R-1738",
+   "posted": "",
+   "source": "workday"
+  },
+  {
+   "company": "Cityblock Health",
+   "website": "http://cityblock.com",
+   "sector": "People Ops",
    "title": "Manager, Medical Economics",
    "location": "USA",
    "workplace": "",
@@ -787,6 +800,19 @@
    "company": "Cityblock Health",
    "website": "http://cityblock.com",
    "sector": "People Ops",
+   "title": "RN Care Manager",
+   "location": "Wilmington, NC",
+   "workplace": "",
+   "team": "",
+   "function": "Other",
+   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/Wilmington-NC/RN-Care-Manager---Triad---HYBRID--Apx-80--remote_R-1742",
+   "posted": "",
+   "source": "workday"
+  },
+  {
+   "company": "Cityblock Health",
+   "website": "http://cityblock.com",
+   "sector": "People Ops",
    "title": "RN Care Manager- North Carolina- Hybrid",
    "location": "7 Locations",
    "workplace": "",
@@ -832,19 +858,6 @@
    "team": "",
    "function": "Clinical",
    "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MI---Detroit/Community-Care-RN--Detroit--MI-Market_R-1697",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
-   "title": "Senior Manager, Workforce Capacity and Productivity",
-   "location": "USA",
-   "workplace": "",
-   "team": "",
-   "function": "Other",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/USA/Senior-Manager--Workforce-Capacity-and-Productivity_R-1719",
    "posted": "",
    "source": "workday"
   },
@@ -1026,7 +1039,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1039,7 +1052,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1065,7 +1078,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1286,7 +1299,7 @@
    "workplace": "Remote",
    "team": "Finance",
    "function": "Finance",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5266987007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267052007",
    "posted": "2026-10-15",
    "source": "greenhouse"
   },
@@ -1299,7 +1312,7 @@
    "workplace": "Remote",
    "team": "Finance",
    "function": "Finance",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267052007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5266987007",
    "posted": "2026-10-15",
    "source": "greenhouse"
   },
@@ -1392,19 +1405,6 @@
    "function": "Clinical",
    "url": "https://jobs.ashbyhq.com/eightsleep/3a7a9940-8137-4f9d-becd-e981de527218",
    "posted": "2026-08-16",
-   "source": "ashby"
-  },
-  {
-   "company": "Eight Sleep",
-   "website": "https://www.eightsleep.com",
-   "sector": "People Ops",
-   "title": "Field Service Engineer (Contract)",
-   "location": "New York City, Las Vegas, Milwaukee, Charlotte, Denver, San Francisco, St. Louis, Virginia Beach, Los Angeles, Minneapolis, Tampa, Seattle, Washington, DC, Portland, Phoenix, Detroit, Philadelphia, Austin, Knoxville, Boston Area, Dallas, San Diego, Nashville, Pittsburgh, Kansas City, Columbus, Atlanta, Saratoga Springs, Oklahoma City, Chicago, Jacksonville, Sacramento, Miami, Houston, Salt Lake City, Indianapolis",
-   "workplace": "On-site",
-   "team": "Hardware Engineering",
-   "function": "Engineering",
-   "url": "https://jobs.ashbyhq.com/eightsleep/aeff9ae3-ce36-49ba-916d-d8f07c75997f",
-   "posted": "2026-11-15",
    "source": "ashby"
   },
   {
@@ -2009,6 +2009,19 @@
    "company": "Finix",
    "website": "https://finix.com/",
    "sector": "Fintech",
+   "title": "Manager, Enterprise Sales",
+   "location": "San Francisco, Orlando",
+   "workplace": "On-site",
+   "team": "Sales",
+   "function": "Sales",
+   "url": "https://jobs.lever.co/finix/cfb6e7ac-c67a-4a23-bc0f-6c916fa5aea2",
+   "posted": "2026-10-08",
+   "source": "lever"
+  },
+  {
+   "company": "Finix",
+   "website": "https://finix.com/",
+   "sector": "Fintech",
    "title": "Manager, Outside Sales",
    "location": "San Francisco, Orlando",
    "workplace": "On-site",
@@ -2088,7 +2101,7 @@
    "website": "https://finix.com/",
    "sector": "Fintech",
    "title": "Senior Business Recruiter",
-   "location": "San Francisco, Remote",
+   "location": "San Francisco",
    "workplace": "On-site",
    "team": "Talent",
    "function": "People",
@@ -2530,12 +2543,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive",
-   "location": "Minneapolis, Minnesota, United States",
+   "location": "San Francisco, California, United States",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=6531808003",
-   "posted": "2025-04-03",
+   "url": "https://paystand.com/job-listing/?gh_jid=8039684003",
+   "posted": "2026-10-20",
    "source": "greenhouse"
   },
   {
@@ -2543,12 +2556,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive",
-   "location": "San Francisco, California, United States",
+   "location": "Minneapolis, Minnesota, United States",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8039684003",
-   "posted": "2026-10-20",
+   "url": "https://paystand.com/job-listing/?gh_jid=6531808003",
+   "posted": "2025-04-03",
    "source": "greenhouse"
   },
   {
@@ -2582,11 +2595,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive – LATAM",
-   "location": "Ciudad de México",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
    "posted": "2026-11-25",
    "source": "greenhouse"
   },
@@ -2595,11 +2608,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive – LATAM",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Ciudad de México",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
    "posted": "2026-11-25",
    "source": "greenhouse"
   },
@@ -2614,6 +2627,19 @@
    "function": "Sales",
    "url": "https://paystand.com/job-listing/?gh_jid=7673999003",
    "posted": "2026-03-31",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Paystand",
+   "website": "https://paystand.com",
+   "sector": "Fintech",
+   "title": "Copywriter",
+   "location": "Mexico, Mexico",
+   "workplace": "",
+   "team": "Marketing- Demand Generation",
+   "function": "Marketing",
+   "url": "https://paystand.com/job-listing/?gh_jid=8227728003",
+   "posted": "2026-12-07",
    "source": "greenhouse"
   },
   {
@@ -2712,11 +2738,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Senior Account Executive",
-   "location": "Minneapolis, Minnesota, United States",
+   "location": "Austin, Texas, United States",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8046210003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8046211003",
    "posted": "2026-10-27",
    "source": "greenhouse"
   },
@@ -2725,11 +2751,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Senior Account Executive",
-   "location": "Austin, Texas, United States",
+   "location": "Minneapolis, Minnesota, United States",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8046211003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8046210003",
    "posted": "2026-10-27",
    "source": "greenhouse"
   },
@@ -2757,19 +2783,6 @@
    "function": "Sales",
    "url": "https://paystand.com/job-listing/?gh_jid=7849145003",
    "posted": "2026-10-27",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Senior Channels Partner Manager, Sage",
-   "location": "Austin, Texas, United States; Minneapolis, Minnesota, United States; Remote; San Francisco, California, United States; Santa Cruz, California, United States",
-   "workplace": "Remote",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8207515003",
-   "posted": "2026-11-17",
    "source": "greenhouse"
   },
   {
@@ -2975,7 +2988,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Ellis",
@@ -2983,7 +2996,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Emerge Career",
@@ -2991,7 +3004,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Heru",
@@ -2999,7 +3012,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Measured",
@@ -3007,7 +3020,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "OnTop",
@@ -3015,7 +3028,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Zoe Financial",
@@ -3023,7 +3036,7 @@
    "jobs": 2,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Bankjoy",
@@ -3031,7 +3044,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Blissway",
@@ -3039,15 +3052,15 @@
    "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
-   "jobs": 38,
+   "jobs": 39,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Daybreak Health",
@@ -3055,31 +3068,32 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Eight Sleep",
    "source": "ashby",
-   "jobs": 28,
+   "jobs": 27,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Esusu",
    "source": "esusu",
    "jobs": 6,
-   "ok": true,
-   "error": "",
-   "last_success": "2026-12-07"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "last_success": "2026-12-07",
+   "carried_over": true
   },
   {
    "company": "Finix",
    "source": "lever",
-   "jobs": 27,
+   "jobs": 28,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "FlutterFlow",
@@ -3087,7 +3101,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "LoanWell",
@@ -3095,7 +3109,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "OutRival",
@@ -3103,7 +3117,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Paystand",
@@ -3111,7 +3125,7 @@
    "jobs": 23,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "QuickNode",
@@ -3119,7 +3133,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Squire",
@@ -3127,7 +3141,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Tabz",
@@ -3135,7 +3149,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Vitable",
@@ -3143,7 +3157,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-07"
+   "last_success": "2026-12-09"
   },
   {
    "company": "Atomic",
