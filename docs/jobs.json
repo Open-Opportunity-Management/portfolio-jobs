@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T14:28:58Z",
- "job_count": 229,
+ "updated": "2026-12-09T18:27:38Z",
+ "job_count": 235,
  "company_count": 23,
  "jobs": [
   {
@@ -72,13 +72,26 @@
    "company": "Atomic",
    "website": "https://www.atomicvest.com/",
    "sector": "Fintech",
-   "title": "Fractional Financial Operations Analyst, Tax",
+   "title": "Fractional Compliance Analyst",
    "location": "United States",
    "workplace": "Remote",
-   "team": "Finance",
-   "function": "Finance",
-   "url": "https://builtin.com/job/fractional-financial-operations-analyst-tax/11616308",
-   "posted": "2026-10-30",
+   "team": "Compliance",
+   "function": "Operations",
+   "url": "https://builtin.com/job/fractional-compliance/12420239",
+   "posted": "2026-12-09",
+   "source": "manual"
+  },
+  {
+   "company": "Atomic",
+   "website": "https://www.atomicvest.com/",
+   "sector": "Fintech",
+   "title": "Manager of IRA Custody Operations",
+   "location": "United States",
+   "workplace": "Remote",
+   "team": "Operations",
+   "function": "Operations",
+   "url": "https://builtin.com/job/manager-ira-custody-operations/12381106",
+   "posted": "2026-12-09",
    "source": "manual"
   },
   {
@@ -105,6 +118,32 @@
    "function": "Engineering",
    "url": "https://builtin.com/job/partner-support-engineer/11728809",
    "posted": "2026-10-30",
+   "source": "manual"
+  },
+  {
+   "company": "Atomic",
+   "website": "https://www.atomicvest.com/",
+   "sector": "Fintech",
+   "title": "Principal Operations Officer",
+   "location": "United States",
+   "workplace": "Remote",
+   "team": "Operations",
+   "function": "Operations",
+   "url": "https://builtin.com/job/principal-operations-officer/12599790",
+   "posted": "2026-12-09",
+   "source": "manual"
+  },
+  {
+   "company": "Atomic",
+   "website": "https://www.atomicvest.com/",
+   "sector": "Fintech",
+   "title": "Recruiter",
+   "location": "Buenos Aires, Argentina",
+   "workplace": "Remote",
+   "team": "People",
+   "function": "People",
+   "url": "https://builtin.com/job/recruiter/12175691",
+   "posted": "2026-12-09",
    "source": "manual"
   },
   {
@@ -151,12 +190,25 @@
    "website": "https://www.atomicvest.com/",
    "sector": "Fintech",
    "title": "Software Engineer, Front End",
-   "location": "United States & LATAM",
+   "location": "United States",
    "workplace": "Remote",
    "team": "Engineering",
    "function": "Engineering",
-   "url": "https://builtin.com/job/software-engineer-front-end/12080847",
+   "url": "https://builtin.com/job/software-engineer-front-end/12321236",
    "posted": "2026-12-04",
+   "source": "manual"
+  },
+  {
+   "company": "Atomic",
+   "website": "https://www.atomicvest.com/",
+   "sector": "Fintech",
+   "title": "Trader, Corporate Securities Market Making",
+   "location": "United States",
+   "workplace": "Remote",
+   "team": "Trading",
+   "function": "Other",
+   "url": "https://builtin.com/job/trader-corporate-securities-market-making/12599789",
+   "posted": "2026-12-09",
    "source": "manual"
   },
   {
@@ -1039,7 +1091,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1052,7 +1104,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1078,7 +1130,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1299,7 +1351,7 @@
    "workplace": "Remote",
    "team": "Finance",
    "function": "Finance",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267052007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5266987007",
    "posted": "2026-10-15",
    "source": "greenhouse"
   },
@@ -1312,7 +1364,7 @@
    "workplace": "Remote",
    "team": "Finance",
    "function": "Finance",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5266987007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267052007",
    "posted": "2026-10-15",
    "source": "greenhouse"
   },
@@ -2543,6 +2595,19 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive",
+   "location": "Austin, Texas, United States",
+   "workplace": "",
+   "team": "Sales",
+   "function": "Sales",
+   "url": "https://paystand.com/job-listing/?gh_jid=8039683003",
+   "posted": "2026-10-20",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Paystand",
+   "website": "https://paystand.com",
+   "sector": "Fintech",
+   "title": "Account Executive",
    "location": "San Francisco, California, United States",
    "workplace": "",
    "team": "Sales",
@@ -2569,19 +2634,6 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive",
-   "location": "Austin, Texas, United States",
-   "workplace": "",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8039683003",
-   "posted": "2026-10-20",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Account Executive",
    "location": "Santa Cruz, California, United States",
    "workplace": "",
    "team": "Sales",
@@ -2595,11 +2647,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive – LATAM",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Ciudad de México",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
    "posted": "2026-11-25",
    "source": "greenhouse"
   },
@@ -2608,11 +2660,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive – LATAM",
-   "location": "Ciudad de México",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
    "posted": "2026-11-25",
    "source": "greenhouse"
   },
@@ -2816,12 +2868,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Vice President of Product",
-   "location": "Santa Cruz, California, United States",
+   "location": "Ciudad de México; Guadalajara, Jalisco, Mexico; Mexico, Mexico",
    "workplace": "",
    "team": "Product",
    "function": "Product",
-   "url": "https://paystand.com/job-listing/?gh_jid=7830258003",
-   "posted": "2026-08-06",
+   "url": "https://paystand.com/job-listing/?gh_jid=7830346003",
+   "posted": "2026-08-17",
    "source": "greenhouse"
   },
   {
@@ -2829,12 +2881,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Vice President of Product",
-   "location": "Ciudad de México; Guadalajara, Jalisco, Mexico; Mexico, Mexico",
+   "location": "Santa Cruz, California, United States",
    "workplace": "",
    "team": "Product",
    "function": "Product",
-   "url": "https://paystand.com/job-listing/?gh_jid=7830346003",
-   "posted": "2026-08-17",
+   "url": "https://paystand.com/job-listing/?gh_jid=7830258003",
+   "posted": "2026-08-06",
    "source": "greenhouse"
   },
   {
@@ -2893,6 +2945,19 @@
    "company": "Subject",
    "website": "https://subject.com",
    "sector": "People Ops",
+   "title": "Account Manager",
+   "location": "Austin, TX",
+   "workplace": "On-site",
+   "team": "Sales",
+   "function": "Sales",
+   "url": "https://builtin.com/job/account-executive/11741262",
+   "posted": "2026-12-09",
+   "source": "manual"
+  },
+  {
+   "company": "Subject",
+   "website": "https://subject.com",
+   "sector": "People Ops",
    "title": "Event & Marketing Coordinator",
    "location": "Austin, TX",
    "workplace": "On-site",
@@ -2926,6 +2991,19 @@
    "function": "Sales",
    "url": "https://jobs.ashbyhq.com/vitable/5dec3ae9-c24b-4f35-93f9-910529003ef7",
    "posted": "2026-11-15",
+   "source": "ashby"
+  },
+  {
+   "company": "Vitable",
+   "website": "https://vitablehealth.com",
+   "sector": "People Ops",
+   "title": "Director of Enrollment Operations",
+   "location": "Remote",
+   "workplace": "Remote",
+   "team": "Operations",
+   "function": "Operations",
+   "url": "https://jobs.ashbyhq.com/vitable/b1ef78a6-3fe4-4ea3-b440-16fa8efec77b",
+   "posted": "2026-12-09",
    "source": "ashby"
   },
   {
@@ -3082,9 +3160,10 @@
    "company": "Esusu",
    "source": "esusu",
    "jobs": 6,
-   "ok": true,
-   "error": "",
-   "last_success": "2026-12-09"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "last_success": "2026-12-09",
+   "carried_over": true
   },
   {
    "company": "Finix",
@@ -3153,7 +3232,7 @@
   {
    "company": "Vitable",
    "source": "ashby",
-   "jobs": 3,
+   "jobs": 4,
    "ok": true,
    "error": "",
    "last_success": "2026-12-09"
@@ -3161,7 +3240,7 @@
   {
    "company": "Atomic",
    "source": "manual",
-   "jobs": 9,
+   "jobs": 13,
    "ok": true,
    "error": ""
   },
@@ -3182,7 +3261,7 @@
   {
    "company": "Subject",
    "source": "manual",
-   "jobs": 2,
+   "jobs": 3,
    "ok": true,
    "error": ""
   }
