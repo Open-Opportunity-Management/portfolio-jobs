@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T14:32:36Z",
- "job_count": 234,
+ "updated": "2026-12-11T14:31:17Z",
+ "job_count": 237,
  "company_count": 23,
  "jobs": [
   {
@@ -3010,6 +3010,45 @@
    "company": "Vitable",
    "website": "https://vitablehealth.com",
    "sector": "People Ops",
+   "title": "Mental Health Coach - Telehealth (1099)",
+   "location": "Remote",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://jobs.ashbyhq.com/vitable/867cee15-a4f1-41d9-a0a1-fd39c121ac62",
+   "posted": "2026-12-10",
+   "source": "ashby"
+  },
+  {
+   "company": "Vitable",
+   "website": "https://vitablehealth.com",
+   "sector": "People Ops",
+   "title": "Nurse Practitioner - Telehealth 1099",
+   "location": "Remote",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://jobs.ashbyhq.com/vitable/6b20ab63-2d0d-4c63-bcbd-bc4e2c64fb14",
+   "posted": "2026-12-10",
+   "source": "ashby"
+  },
+  {
+   "company": "Vitable",
+   "website": "https://vitablehealth.com",
+   "sector": "People Ops",
+   "title": "Physician | MD - Telehealth 1099",
+   "location": "Remote",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://jobs.ashbyhq.com/vitable/e9f10e0d-2bcb-4774-9a81-f44443737de4",
+   "posted": "2026-12-10",
+   "source": "ashby"
+  },
+  {
+   "company": "Vitable",
+   "website": "https://vitablehealth.com",
+   "sector": "People Ops",
    "title": "Sales Development Representative",
    "location": "Remote",
    "workplace": "Remote",
@@ -3053,7 +3092,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Ellis",
@@ -3061,7 +3100,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Emerge Career",
@@ -3069,7 +3108,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Heru",
@@ -3077,7 +3116,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Measured",
@@ -3085,7 +3124,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "OnTop",
@@ -3093,7 +3132,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Zoe Financial",
@@ -3101,7 +3140,7 @@
    "jobs": 2,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Bankjoy",
@@ -3109,7 +3148,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Blissway",
@@ -3117,15 +3156,16 @@
    "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
    "jobs": 39,
-   "ok": true,
-   "error": "",
-   "last_success": "2026-12-10"
+   "ok": false,
+   "error": "RuntimeError: Browser request refused (HTTP 429)",
+   "last_success": "2026-12-10",
+   "carried_over": true
   },
   {
    "company": "Daybreak Health",
@@ -3133,7 +3173,7 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Eight Sleep",
@@ -3141,7 +3181,7 @@
    "jobs": 27,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Esusu",
@@ -3158,7 +3198,7 @@
    "jobs": 28,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "FlutterFlow",
@@ -3166,7 +3206,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "LoanWell",
@@ -3174,7 +3214,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "OutRival",
@@ -3182,7 +3222,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Paystand",
@@ -3190,7 +3230,7 @@
    "jobs": 22,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "QuickNode",
@@ -3198,7 +3238,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Squire",
@@ -3206,7 +3246,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Tabz",
@@ -3214,15 +3254,15 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Vitable",
    "source": "ashby",
-   "jobs": 4,
+   "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-10"
+   "last_success": "2026-12-11"
   },
   {
    "company": "Atomic",
