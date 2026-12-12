@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:31:17Z",
+ "updated": "2026-12-12T14:28:05Z",
  "job_count": 237,
  "company_count": 23,
  "jobs": [
@@ -897,6 +897,19 @@
    "team": "",
    "function": "Clinical",
    "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MI---Detroit/Community-Care-RN--Detroit--MI-Market_R-1697",
+   "posted": "",
+   "source": "workday"
+  },
+  {
+   "company": "Cityblock Health",
+   "website": "http://cityblock.com",
+   "sector": "People Ops",
+   "title": "RN Community Care- IL Market- Chicago",
+   "location": "3 Locations",
+   "workplace": "",
+   "team": "",
+   "function": "Other",
+   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/Illinois-Launchpad-IL/RN-Community-Care--IL-Market--Chicago_R-1769",
    "posted": "",
    "source": "workday"
   },
@@ -2647,11 +2660,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive – LATAM",
-   "location": "Ciudad de México",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
    "posted": "2026-11-25",
    "source": "greenhouse"
   },
@@ -2660,11 +2673,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive – LATAM",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Ciudad de México",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
    "posted": "2026-11-25",
    "source": "greenhouse"
   },
@@ -2698,19 +2711,6 @@
    "company": "Paystand",
    "website": "https://paystand.com",
    "sector": "Fintech",
-   "title": "Customer Success Manager",
-   "location": "Ciudad de México",
-   "workplace": "",
-   "team": "",
-   "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8164191003",
-   "posted": "2026-11-06",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
    "title": "Digital Growth Manager",
    "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
@@ -2725,12 +2725,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Implementation Specialist",
-   "location": "Hermosillo, Sonora, Mexico",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "",
    "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218477003",
-   "posted": "2026-11-27",
+   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
+   "posted": "2026-10-26",
    "source": "greenhouse"
   },
   {
@@ -2738,12 +2738,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Implementation Specialist",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Hermosillo, Sonora, Mexico",
    "workplace": "",
    "team": "",
    "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
-   "posted": "2026-10-26",
+   "url": "https://paystand.com/job-listing/?gh_jid=8218477003",
+   "posted": "2026-11-27",
    "source": "greenhouse"
   },
   {
@@ -2990,7 +2990,7 @@
    "team": "Operations",
    "function": "Operations",
    "url": "https://jobs.ashbyhq.com/vitable/b1ef78a6-3fe4-4ea3-b440-16fa8efec77b",
-   "posted": "2026-12-09",
+   "posted": "2026-12-11",
    "source": "ashby"
   },
   {
@@ -3010,33 +3010,20 @@
    "company": "Vitable",
    "website": "https://vitablehealth.com",
    "sector": "People Ops",
-   "title": "Mental Health Coach - Telehealth (1099)",
+   "title": "Sales Development Representative",
    "location": "Remote",
    "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://jobs.ashbyhq.com/vitable/867cee15-a4f1-41d9-a0a1-fd39c121ac62",
-   "posted": "2026-12-10",
+   "team": "GTM",
+   "function": "Sales",
+   "url": "https://jobs.ashbyhq.com/vitable/d6ca6d3c-30af-4eee-89de-5fcd34d7a3a5",
+   "posted": "2026-11-16",
    "source": "ashby"
   },
   {
    "company": "Vitable",
    "website": "https://vitablehealth.com",
    "sector": "People Ops",
-   "title": "Nurse Practitioner - Telehealth 1099",
-   "location": "Remote",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://jobs.ashbyhq.com/vitable/6b20ab63-2d0d-4c63-bcbd-bc4e2c64fb14",
-   "posted": "2026-12-10",
-   "source": "ashby"
-  },
-  {
-   "company": "Vitable",
-   "website": "https://vitablehealth.com",
-   "sector": "People Ops",
-   "title": "Physician | MD - Telehealth 1099",
+   "title": "Telemedicine Primary Care Physician (MD/DO)",
    "location": "Remote",
    "workplace": "Remote",
    "team": "Clinical",
@@ -3049,13 +3036,26 @@
    "company": "Vitable",
    "website": "https://vitablehealth.com",
    "sector": "People Ops",
-   "title": "Sales Development Representative",
+   "title": "Virtual Mental Health Coach",
    "location": "Remote",
    "workplace": "Remote",
-   "team": "GTM",
-   "function": "Sales",
-   "url": "https://jobs.ashbyhq.com/vitable/d6ca6d3c-30af-4eee-89de-5fcd34d7a3a5",
-   "posted": "2026-11-16",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://jobs.ashbyhq.com/vitable/867cee15-a4f1-41d9-a0a1-fd39c121ac62",
+   "posted": "2026-12-10",
+   "source": "ashby"
+  },
+  {
+   "company": "Vitable",
+   "website": "https://vitablehealth.com",
+   "sector": "People Ops",
+   "title": "Virtual Primary Care Nurse Practitioner",
+   "location": "Remote",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://jobs.ashbyhq.com/vitable/6b20ab63-2d0d-4c63-bcbd-bc4e2c64fb14",
+   "posted": "2026-12-11",
    "source": "ashby"
   },
   {
@@ -3090,9 +3090,10 @@
    "company": "Afriex",
    "source": "scrape",
    "jobs": 3,
-   "ok": true,
-   "error": "",
-   "last_success": "2026-12-11"
+   "ok": false,
+   "error": "Found 0 jobs. Page title: \"Careers | Afriex\". Page starts: \"Products Personal Developers Company Resources Log In Create Account Join us at Afriex Come help us shape the future of \" (using spreadsheet rows instead, if any)",
+   "last_success": "2026-12-11",
+   "carried_over": true
   },
   {
    "company": "Ellis",
@@ -3100,7 +3101,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Emerge Career",
@@ -3108,7 +3109,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Heru",
@@ -3116,7 +3117,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Measured",
@@ -3124,7 +3125,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "OnTop",
@@ -3132,7 +3133,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Zoe Financial",
@@ -3140,7 +3141,7 @@
    "jobs": 2,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Bankjoy",
@@ -3148,7 +3149,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Blissway",
@@ -3156,16 +3157,15 @@
    "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
-   "jobs": 39,
-   "ok": false,
-   "error": "RuntimeError: Browser request refused (HTTP 429)",
-   "last_success": "2026-12-10",
-   "carried_over": true
+   "jobs": 40,
+   "ok": true,
+   "error": "",
+   "last_success": "2026-12-12"
   },
   {
    "company": "Daybreak Health",
@@ -3173,7 +3173,7 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Eight Sleep",
@@ -3181,7 +3181,7 @@
    "jobs": 27,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Esusu",
@@ -3198,7 +3198,7 @@
    "jobs": 28,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "FlutterFlow",
@@ -3206,7 +3206,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "LoanWell",
@@ -3214,7 +3214,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "OutRival",
@@ -3222,15 +3222,15 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Paystand",
    "source": "greenhouse",
-   "jobs": 22,
+   "jobs": 21,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "QuickNode",
@@ -3238,7 +3238,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Squire",
@@ -3246,7 +3246,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Tabz",
@@ -3254,7 +3254,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Vitable",
@@ -3262,7 +3262,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-11"
+   "last_success": "2026-12-12"
   },
   {
    "company": "Atomic",
