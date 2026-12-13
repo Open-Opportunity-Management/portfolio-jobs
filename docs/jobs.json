@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T14:28:05Z",
- "job_count": 237,
+ "updated": "2026-12-13T14:26:44Z",
+ "job_count": 238,
  "company_count": 23,
  "jobs": [
   {
@@ -1502,6 +1502,19 @@
    "company": "Eight Sleep",
    "website": "https://www.eightsleep.com",
    "sector": "People Ops",
+   "title": "Growth Marketing Manager",
+   "location": "San Francisco, CA or New York, NY, Remote Global",
+   "workplace": "Remote",
+   "team": "Brand & Growth",
+   "function": "Marketing",
+   "url": "https://jobs.ashbyhq.com/eightsleep/8f2d0aa2-ddb7-431e-b607-07b0e08b0f4b",
+   "posted": "2026-12-13",
+   "source": "ashby"
+  },
+  {
+   "company": "Eight Sleep",
+   "website": "https://www.eightsleep.com",
+   "sector": "People Ops",
    "title": "Hardware Support & Test Intern",
    "location": "San Francisco",
    "workplace": "On-site",
@@ -1918,66 +1931,66 @@
    "company": "Esusu",
    "website": "https://esusurent.com",
    "sector": "Fintech",
-   "title": "Account Executive, Esusu Identity Services (EIS)",
+   "title": "Account Executive, Esusu Identity Services",
    "location": "United States",
    "workplace": "Remote",
-   "team": "Operations",
+   "team": "Sales",
    "function": "Sales",
    "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/013b8004-16c5-4e27-a657-da5fb6824f42/overview",
-   "posted": "2026-10-15",
-   "source": "esusu"
+   "posted": "2026-10-30",
+   "source": "manual"
   },
   {
    "company": "Esusu",
    "website": "https://esusurent.com",
    "sector": "Fintech",
-   "title": "Account Specialist (PH)",
+   "title": "Account Specialist",
    "location": "Philippines",
    "workplace": "Remote",
-   "team": "Account Management",
-   "function": "Other",
+   "team": "Customer Success",
+   "function": "Customer Success",
    "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/582496b2-71ee-4cd3-bce9-de955679c9c8/overview",
-   "posted": "2026-11-16",
-   "source": "esusu"
+   "posted": "2026-12-04",
+   "source": "manual"
   },
   {
    "company": "Esusu",
    "website": "https://esusurent.com",
    "sector": "Fintech",
-   "title": "Accounts Receivable Specialist (US/PH Contractor)",
+   "title": "Accounts Receivable Specialist",
    "location": "United States; Philippines",
    "workplace": "Remote",
    "team": "Finance",
-   "function": "Operations",
+   "function": "Finance",
    "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/715bb38f-8cc0-4388-97c1-92aae3a939da/overview",
-   "posted": "2026-11-16",
-   "source": "esusu"
+   "posted": "2026-12-04",
+   "source": "manual"
   },
   {
    "company": "Esusu",
    "website": "https://esusurent.com",
    "sector": "Fintech",
-   "title": "Customer Service Specialist (PH)",
+   "title": "Customer Service Specialist",
    "location": "Philippines",
    "workplace": "Remote",
-   "team": "Operations",
+   "team": "Customer Success",
    "function": "Customer Success",
    "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/47e7d413-b421-4cdb-98f4-44c6037f60bc/overview",
-   "posted": "2026-08-06",
-   "source": "esusu"
+   "posted": "2026-10-30",
+   "source": "manual"
   },
   {
    "company": "Esusu",
    "website": "https://esusurent.com",
    "sector": "Fintech",
    "title": "Loan Operations Manager",
-   "location": "Philippines",
+   "location": "",
    "workplace": "Remote",
    "team": "Operations",
    "function": "Operations",
    "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/ef8a4288-6043-4e8e-b0eb-4e5feb227a73/overview",
-   "posted": "2026-08-06",
-   "source": "esusu"
+   "posted": "2026-10-30",
+   "source": "manual"
   },
   {
    "company": "Esusu",
@@ -1986,11 +1999,11 @@
    "title": "Senior Revenue Operations Specialist",
    "location": "Philippines",
    "workplace": "Remote",
-   "team": "Revenue Operations",
+   "team": "Operations",
    "function": "Sales",
    "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/673d6a56-2342-483d-b261-a5e12be2e425/overview",
-   "posted": "2026-07-01",
-   "source": "esusu"
+   "posted": "2026-10-30",
+   "source": "manual"
   },
   {
    "company": "Finix",
@@ -3101,7 +3114,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Emerge Career",
@@ -3109,7 +3122,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Heru",
@@ -3117,7 +3130,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Measured",
@@ -3125,7 +3138,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "OnTop",
@@ -3133,7 +3146,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Zoe Financial",
@@ -3141,7 +3154,7 @@
    "jobs": 2,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Bankjoy",
@@ -3149,7 +3162,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Blissway",
@@ -3157,7 +3170,7 @@
    "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Cityblock Health",
@@ -3165,7 +3178,7 @@
    "jobs": 40,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Daybreak Health",
@@ -3173,24 +3186,23 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Eight Sleep",
    "source": "ashby",
-   "jobs": 27,
+   "jobs": 28,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Esusu",
    "source": "esusu",
-   "jobs": 6,
+   "jobs": 0,
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_success": "2026-12-09",
-   "carried_over": true
+   "last_success": "2026-12-09"
   },
   {
    "company": "Finix",
@@ -3198,7 +3210,7 @@
    "jobs": 28,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "FlutterFlow",
@@ -3206,7 +3218,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "LoanWell",
@@ -3214,7 +3226,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "OutRival",
@@ -3222,7 +3234,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Paystand",
@@ -3230,7 +3242,7 @@
    "jobs": 21,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "QuickNode",
@@ -3238,7 +3250,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Squire",
@@ -3246,7 +3258,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Tabz",
@@ -3254,7 +3266,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Vitable",
@@ -3262,7 +3274,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-12"
+   "last_success": "2026-12-13"
   },
   {
    "company": "Atomic",
@@ -3275,6 +3287,13 @@
    "company": "Coworked",
    "source": "manual",
    "jobs": 2,
+   "ok": true,
+   "error": ""
+  },
+  {
+   "company": "Esusu",
+   "source": "manual",
+   "jobs": 6,
    "ok": true,
    "error": ""
   },
