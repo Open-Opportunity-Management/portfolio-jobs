@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T14:26:44Z",
- "job_count": 238,
+ "updated": "2026-12-14T14:33:06Z",
+ "job_count": 242,
  "company_count": 23,
  "jobs": [
   {
@@ -1437,6 +1437,19 @@
    "company": "Eight Sleep",
    "website": "https://www.eightsleep.com",
    "sector": "People Ops",
+   "title": "Art Director, Brand & Campaigns (New York)",
+   "location": "New York City",
+   "workplace": "On-site",
+   "team": "Brand & Growth",
+   "function": "Marketing",
+   "url": "https://jobs.ashbyhq.com/eightsleep/3d7ffbbc-b540-4773-9479-6b2f1f13c7e2",
+   "posted": "2026-12-14",
+   "source": "ashby"
+  },
+  {
+   "company": "Eight Sleep",
+   "website": "https://www.eightsleep.com",
+   "sector": "People Ops",
    "title": "Business Operations Manager (Milan)",
    "location": "Milan",
    "workplace": "On-site",
@@ -1457,6 +1470,32 @@
    "function": "Operations",
    "url": "https://jobs.ashbyhq.com/eightsleep/ab0c84db-dcee-4f4a-9096-a6ea88b62a44",
    "posted": "2024-05-16",
+   "source": "ashby"
+  },
+  {
+   "company": "Eight Sleep",
+   "website": "https://www.eightsleep.com",
+   "sector": "People Ops",
+   "title": "Creative Producer Intern 2027 (New York)",
+   "location": "New York City",
+   "workplace": "On-site",
+   "team": "Brand & Growth",
+   "function": "Design",
+   "url": "https://jobs.ashbyhq.com/eightsleep/27512baf-ad6f-4ad4-87e8-53e32e877d6a",
+   "posted": "2026-12-14",
+   "source": "ashby"
+  },
+  {
+   "company": "Eight Sleep",
+   "website": "https://www.eightsleep.com",
+   "sector": "People Ops",
+   "title": "Design Intern (New York)",
+   "location": "New York City",
+   "workplace": "On-site",
+   "team": "Brand & Growth",
+   "function": "Design",
+   "url": "https://jobs.ashbyhq.com/eightsleep/7a4e9c54-8d46-4577-922a-8f7398b711aa",
+   "posted": "2026-12-14",
    "source": "ashby"
   },
   {
@@ -1691,6 +1730,19 @@
    "function": "Engineering",
    "url": "https://jobs.ashbyhq.com/eightsleep/e9a84433-b292-497e-ad33-15da82056af5",
    "posted": "2026-09-04",
+   "source": "ashby"
+  },
+  {
+   "company": "Eight Sleep",
+   "website": "https://www.eightsleep.com",
+   "sector": "People Ops",
+   "title": "Senior Creative Producer (Milan)",
+   "location": "Milan",
+   "workplace": "On-site",
+   "team": "Brand & Growth",
+   "function": "Design",
+   "url": "https://jobs.ashbyhq.com/eightsleep/b2b63e84-eff9-43b3-b5f9-1c20b2b8a4cf",
+   "posted": "2026-12-14",
    "source": "ashby"
   },
   {
@@ -3114,7 +3166,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Emerge Career",
@@ -3122,7 +3174,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Heru",
@@ -3130,7 +3182,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Measured",
@@ -3138,7 +3190,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "OnTop",
@@ -3146,7 +3198,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Zoe Financial",
@@ -3154,7 +3206,7 @@
    "jobs": 2,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Bankjoy",
@@ -3162,7 +3214,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Blissway",
@@ -3170,15 +3222,16 @@
    "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
    "jobs": 40,
-   "ok": true,
-   "error": "",
-   "last_success": "2026-12-13"
+   "ok": false,
+   "error": "RuntimeError: Browser request refused (HTTP 429)",
+   "last_success": "2026-12-13",
+   "carried_over": true
   },
   {
    "company": "Daybreak Health",
@@ -3186,15 +3239,15 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Eight Sleep",
    "source": "ashby",
-   "jobs": 28,
+   "jobs": 32,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Esusu",
@@ -3210,7 +3263,7 @@
    "jobs": 28,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "FlutterFlow",
@@ -3218,7 +3271,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "LoanWell",
@@ -3226,7 +3279,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "OutRival",
@@ -3234,7 +3287,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Paystand",
@@ -3242,7 +3295,7 @@
    "jobs": 21,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "QuickNode",
@@ -3250,7 +3303,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Squire",
@@ -3258,7 +3311,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Tabz",
@@ -3266,7 +3319,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Vitable",
@@ -3274,7 +3327,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-13"
+   "last_success": "2026-12-14"
   },
   {
    "company": "Atomic",
