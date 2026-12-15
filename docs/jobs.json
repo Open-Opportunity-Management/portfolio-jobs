@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-14T14:33:06Z",
- "job_count": 242,
+ "updated": "2026-12-15T14:29:00Z",
+ "job_count": 239,
  "company_count": 23,
  "jobs": [
   {
    "company": "Afriex",
    "website": "https://www.afriex.com/",
    "sector": "Fintech",
-   "title": "Corporate FX Specialist (Relationship Management)",
-   "location": "Lagos, Nigeria (Hybrid/Remote)",
-   "workplace": "Remote",
-   "team": "",
+   "title": "Corporate FX Specialist",
+   "location": "Lagos, Nigeria",
+   "workplace": "Hybrid",
+   "team": "Sales",
    "function": "Finance",
    "url": "https://www.afriex.com/careers",
-   "posted": "",
-   "source": "scrape"
+   "posted": "2026-10-30",
+   "source": "manual"
   },
   {
    "company": "Afriex",
@@ -22,25 +22,25 @@
    "sector": "Fintech",
    "title": "Customer Support Associate",
    "location": "Côte d'Ivoire; Cameroon",
-   "workplace": "",
-   "team": "",
+   "workplace": "Remote",
+   "team": "Customer Success",
    "function": "Customer Success",
    "url": "https://afriexinc.applytojob.com/apply/GGpkO8PoS4/Customer-Support-Associate-Cte-DIvoire",
-   "posted": "",
-   "source": "scrape"
+   "posted": "2026-10-30",
+   "source": "manual"
   },
   {
    "company": "Afriex",
    "website": "https://www.afriex.com/",
    "sector": "Fintech",
    "title": "Sales Operations Executive",
-   "location": "Lagos, Nigeria (Hybrid/Remote)",
-   "workplace": "Remote",
-   "team": "",
+   "location": "Lagos, Nigeria",
+   "workplace": "Hybrid",
+   "team": "Sales",
    "function": "Sales",
    "url": "https://www.afriex.com/careers",
-   "posted": "",
-   "source": "scrape"
+   "posted": "2026-10-30",
+   "source": "manual"
   },
   {
    "company": "Atomic",
@@ -891,19 +891,6 @@
    "company": "Cityblock Health",
    "website": "http://cityblock.com",
    "sector": "People Ops",
-   "title": "RN Community Care Clinician - Detroit, MI Market",
-   "location": "MI - Detroit",
-   "workplace": "",
-   "team": "",
-   "function": "Clinical",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MI---Detroit/Community-Care-RN--Detroit--MI-Market_R-1697",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
    "title": "RN Community Care- IL Market- Chicago",
    "location": "3 Locations",
    "workplace": "",
@@ -1104,7 +1091,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1117,7 +1104,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1143,7 +1130,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1364,7 +1351,7 @@
    "workplace": "Remote",
    "team": "Finance",
    "function": "Finance",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5266987007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267052007",
    "posted": "2026-10-15",
    "source": "greenhouse"
   },
@@ -1377,7 +1364,7 @@
    "workplace": "Remote",
    "team": "Finance",
    "function": "Finance",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267052007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5266987007",
    "posted": "2026-10-15",
    "source": "greenhouse"
   },
@@ -1788,6 +1775,19 @@
    "company": "Eight Sleep",
    "website": "https://www.eightsleep.com",
    "sector": "People Ops",
+   "title": "Senior Product Manager",
+   "location": "New York City",
+   "workplace": "On-site",
+   "team": "Product",
+   "function": "Product",
+   "url": "https://jobs.ashbyhq.com/eightsleep/13436736-e446-4946-bae0-f91bf0eafacc",
+   "posted": "2026-12-14",
+   "source": "ashby"
+  },
+  {
+   "company": "Eight Sleep",
+   "website": "https://www.eightsleep.com",
+   "sector": "People Ops",
    "title": "Senior Thermal Engineer",
    "location": "San Francisco",
    "workplace": "On-site",
@@ -1892,12 +1892,12 @@
    "company": "Emerge Career",
    "website": "https://www.emergecareer.com/",
    "sector": "People Ops",
-   "title": "Enterprise Account Executive",
+   "title": "Founding Government Affairs",
    "location": "New York, NY, US",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://www.ycombinator.com/companies/emerge-career/jobs/2slZwQQ-enterprise-account-executive",
+   "url": "https://www.ycombinator.com/companies/emerge-career/jobs/yJRv8D6-founding-government-affairs",
    "posted": "",
    "source": "scrape"
   },
@@ -1924,45 +1924,6 @@
    "team": "Sales",
    "function": "Sales",
    "url": "https://www.ycombinator.com/companies/emerge-career/jobs/w2sUNPT-founding-public-sector-account-executive",
-   "posted": "",
-   "source": "scrape"
-  },
-  {
-   "company": "Emerge Career",
-   "website": "https://www.emergecareer.com/",
-   "sector": "People Ops",
-   "title": "New Business & Strategy Lead",
-   "location": "New York, NY, US",
-   "workplace": "",
-   "team": "Operations",
-   "function": "Operations",
-   "url": "https://www.ycombinator.com/companies/emerge-career/jobs/AScaDBa-new-business-strategy-lead",
-   "posted": "",
-   "source": "scrape"
-  },
-  {
-   "company": "Emerge Career",
-   "website": "https://www.emergecareer.com/",
-   "sector": "People Ops",
-   "title": "Senior Partnerships Manager",
-   "location": "New York, NY, US",
-   "workplace": "",
-   "team": "Operations",
-   "function": "Sales",
-   "url": "https://www.ycombinator.com/companies/emerge-career/jobs/KzoPhmX-senior-partnerships-manager",
-   "posted": "",
-   "source": "scrape"
-  },
-  {
-   "company": "Emerge Career",
-   "website": "https://www.emergecareer.com/",
-   "sector": "People Ops",
-   "title": "Social Media Marketing Intern",
-   "location": "New York, NY, US",
-   "workplace": "",
-   "team": "Marketing",
-   "function": "Marketing",
-   "url": "https://www.ycombinator.com/companies/emerge-career/jobs/OgysbpH-social-media-marketing-intern",
    "posted": "",
    "source": "scrape"
   },
@@ -2673,19 +2634,6 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive",
-   "location": "Austin, Texas, United States",
-   "workplace": "",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8039683003",
-   "posted": "2026-10-20",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Account Executive",
    "location": "San Francisco, California, United States",
    "workplace": "",
    "team": "Sales",
@@ -2705,6 +2653,19 @@
    "function": "Sales",
    "url": "https://paystand.com/job-listing/?gh_jid=6531808003",
    "posted": "2025-04-03",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Paystand",
+   "website": "https://paystand.com",
+   "sector": "Fintech",
+   "title": "Account Executive",
+   "location": "Austin, Texas, United States",
+   "workplace": "",
+   "team": "Sales",
+   "function": "Sales",
+   "url": "https://paystand.com/job-listing/?gh_jid=8039683003",
+   "posted": "2026-10-20",
    "source": "greenhouse"
   },
   {
@@ -2868,11 +2829,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Senior Account Executive",
-   "location": "Santa Cruz, California, United States",
+   "location": "Minneapolis, Minnesota, United States",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=7849145003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8046210003",
    "posted": "2026-10-27",
    "source": "greenhouse"
   },
@@ -2881,11 +2842,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Senior Account Executive",
-   "location": "Minneapolis, Minnesota, United States",
+   "location": "Santa Cruz, California, United States",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8046210003",
+   "url": "https://paystand.com/job-listing/?gh_jid=7849145003",
    "posted": "2026-10-27",
    "source": "greenhouse"
   },
@@ -2900,6 +2861,19 @@
    "function": "Sales",
    "url": "https://paystand.com/job-listing/?gh_jid=8046209003",
    "posted": "2026-10-27",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Paystand",
+   "website": "https://paystand.com",
+   "sector": "Fintech",
+   "title": "Senior Fullstack Engineer",
+   "location": "Hermosillo, Sonora, Mexico",
+   "workplace": "",
+   "team": "Engineering",
+   "function": "Engineering",
+   "url": "https://paystand.com/job-listing/?gh_jid=7905193003",
+   "posted": "2026-09-24",
    "source": "greenhouse"
   },
   {
@@ -3127,24 +3101,11 @@
    "company": "Zoe Financial",
    "website": "https://zoefinancial.com",
    "sector": "Fintech",
-   "title": "Marketing Analyst",
+   "title": "Trading Ops Analyst",
    "location": "Bogotá, Colombia",
    "workplace": "",
    "team": "",
-   "function": "Marketing",
-   "url": "https://zoefinancial.com/careers",
-   "posted": "",
-   "source": "scrape"
-  },
-  {
-   "company": "Zoe Financial",
-   "website": "https://zoefinancial.com",
-   "sector": "Fintech",
-   "title": "Social Media and Email Marketing Specialist",
-   "location": "New York, NY",
-   "workplace": "",
-   "team": "",
-   "function": "Marketing",
+   "function": "Operations",
    "url": "https://zoefinancial.com/careers",
    "posted": "",
    "source": "scrape"
@@ -3154,11 +3115,10 @@
   {
    "company": "Afriex",
    "source": "scrape",
-   "jobs": 3,
+   "jobs": 0,
    "ok": false,
    "error": "Found 0 jobs. Page title: \"Careers | Afriex\". Page starts: \"Products Personal Developers Company Resources Log In Create Account Join us at Afriex Come help us shape the future of \" (using spreadsheet rows instead, if any)",
-   "last_success": "2026-12-11",
-   "carried_over": true
+   "last_success": "2026-12-11"
   },
   {
    "company": "Ellis",
@@ -3166,15 +3126,15 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Emerge Career",
    "source": "scrape",
-   "jobs": 7,
+   "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Heru",
@@ -3182,7 +3142,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Measured",
@@ -3190,7 +3150,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "OnTop",
@@ -3198,15 +3158,15 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Zoe Financial",
    "source": "scrape",
-   "jobs": 2,
+   "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Bankjoy",
@@ -3214,7 +3174,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Blissway",
@@ -3222,16 +3182,15 @@
    "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
-   "jobs": 40,
-   "ok": false,
-   "error": "RuntimeError: Browser request refused (HTTP 429)",
-   "last_success": "2026-12-13",
-   "carried_over": true
+   "jobs": 39,
+   "ok": true,
+   "error": "",
+   "last_success": "2026-12-15"
   },
   {
    "company": "Daybreak Health",
@@ -3239,15 +3198,15 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Eight Sleep",
    "source": "ashby",
-   "jobs": 32,
+   "jobs": 33,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Esusu",
@@ -3263,7 +3222,7 @@
    "jobs": 28,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "FlutterFlow",
@@ -3271,7 +3230,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "LoanWell",
@@ -3279,7 +3238,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "OutRival",
@@ -3287,15 +3246,15 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Paystand",
    "source": "greenhouse",
-   "jobs": 21,
+   "jobs": 22,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "QuickNode",
@@ -3303,7 +3262,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Squire",
@@ -3311,7 +3270,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Tabz",
@@ -3319,7 +3278,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
   },
   {
    "company": "Vitable",
@@ -3327,7 +3286,14 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-14"
+   "last_success": "2026-12-15"
+  },
+  {
+   "company": "Afriex",
+   "source": "manual",
+   "jobs": 3,
+   "ok": true,
+   "error": ""
   },
   {
    "company": "Atomic",
