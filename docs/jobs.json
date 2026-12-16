@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T14:29:00Z",
- "job_count": 239,
+ "updated": "2026-12-16T14:23:52Z",
+ "job_count": 236,
  "company_count": 23,
  "jobs": [
   {
@@ -514,19 +514,6 @@
    "company": "Cityblock Health",
    "website": "http://cityblock.com",
    "sector": "People Ops",
-   "title": "Bilingual Primary Care Physician- $20k Sign-On Tampa, FL",
-   "location": "Tampa Launchpad (FL)",
-   "workplace": "",
-   "team": "",
-   "function": "Clinical",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/Tampa-Launchpad-FL/Bilingual-Hybrid-Primary-Care-Physician--Tampa--FL_R-1690",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
    "title": "Bilingual RN Care Manager- $5K Sign-ON!",
    "location": "4 Locations",
    "workplace": "",
@@ -728,19 +715,6 @@
    "team": "",
    "function": "Operations",
    "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MA-MIC-Touchdown-MA/Medical-Assistant_R-1701",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
-   "title": "Medical Assistant - Charlotte, NC",
-   "location": "Charlotte Hub (NC)",
-   "workplace": "",
-   "team": "",
-   "function": "Operations",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/Charlotte-Hub-NC/Medical-Assistant---Charlotte--NC_R-1749",
    "posted": "",
    "source": "workday"
   },
@@ -1034,6 +1008,32 @@
    "company": "Daybreak Health",
    "website": "https://www.daybreakhealth.com/",
    "sector": "People Ops",
+   "title": "Finance Analyst",
+   "location": "Remote US Nationwide",
+   "workplace": "Remote",
+   "team": "Finance",
+   "function": "Finance",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267465007",
+   "posted": "2026-10-16",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Finance Analyst",
+   "location": "Remote US Nationwide",
+   "workplace": "Remote",
+   "team": "Finance",
+   "function": "Finance",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267358007",
+   "posted": "2026-10-16",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
    "title": "LCSW, LMHC, LPC. LMFT - Work with students, Fully Remote!",
    "location": "Louisiana",
    "workplace": "",
@@ -1052,7 +1052,7 @@
    "workplace": "",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312138007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312132007",
    "posted": "2026-11-30",
    "source": "greenhouse"
   },
@@ -1065,7 +1065,7 @@
    "workplace": "",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312132007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312138007",
    "posted": "2026-11-30",
    "source": "greenhouse"
   },
@@ -1091,32 +1091,6 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
-   "posted": "2026-10-16",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
-   "location": "California (Remote)",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
-   "posted": "2026-10-16",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
-   "location": "California (Remote)",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267944007",
    "posted": "2026-10-16",
    "source": "greenhouse"
@@ -1130,7 +1104,33 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
+   "posted": "2026-10-16",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
+   "location": "California (Remote)",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
+   "posted": "2026-10-16",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
+   "location": "California (Remote)",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1169,6 +1169,19 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302460007",
+   "posted": "2026-11-19",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (California License Required)",
+   "location": "Remote US Nationwide",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302421007",
    "posted": "2026-11-19",
    "source": "greenhouse"
@@ -1184,32 +1197,6 @@
    "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302422007",
    "posted": "2026-11-19",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (California License Required)",
-   "location": "Remote US Nationwide",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302460007",
-   "posted": "2026-11-19",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (LCSW, LPCC, LMFT) - $75-$95/Session, Work with Youth and Adults!",
-   "location": "California Remote",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5275710007",
-   "posted": "2026-10-26",
    "source": "greenhouse"
   },
   {
@@ -1242,6 +1229,19 @@
    "company": "Daybreak Health",
    "website": "https://www.daybreakhealth.com/",
    "sector": "People Ops",
+   "title": "Licensed Therapist (LCSW, LPCC, LMFT) - $75-$95/Session, Work with Youth and Adults!",
+   "location": "California Remote",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5275710007",
+   "posted": "2026-10-26",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
    "title": "Licensed Therapist/Adult Teletherapy, CA Remote",
    "location": "California (Remote)",
    "workplace": "Remote",
@@ -1260,8 +1260,8 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5311945007",
-   "posted": "2026-11-30",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5327357007",
+   "posted": "2026-12-15",
    "source": "greenhouse"
   },
   {
@@ -1286,8 +1286,8 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5271858007",
-   "posted": "2026-10-22",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5286691007",
+   "posted": "2026-11-05",
    "source": "greenhouse"
   },
   {
@@ -1299,8 +1299,8 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5286691007",
-   "posted": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5271858007",
+   "posted": "2026-10-22",
    "source": "greenhouse"
   },
   {
@@ -1340,32 +1340,6 @@
    "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312080007",
    "posted": "2026-12-01",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Sr. Director, RCM",
-   "location": "Remote US Nationwide",
-   "workplace": "Remote",
-   "team": "Finance",
-   "function": "Finance",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267052007",
-   "posted": "2026-10-15",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Sr. Director, RCM",
-   "location": "Remote US Nationwide",
-   "workplace": "Remote",
-   "team": "Finance",
-   "function": "Finance",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5266987007",
-   "posted": "2026-10-15",
    "source": "greenhouse"
   },
   {
@@ -1535,19 +1509,6 @@
    "function": "Marketing",
    "url": "https://jobs.ashbyhq.com/eightsleep/8f2d0aa2-ddb7-431e-b607-07b0e08b0f4b",
    "posted": "2026-12-13",
-   "source": "ashby"
-  },
-  {
-   "company": "Eight Sleep",
-   "website": "https://www.eightsleep.com",
-   "sector": "People Ops",
-   "title": "Hardware Support & Test Intern",
-   "location": "San Francisco",
-   "workplace": "On-site",
-   "team": "Hardware Engineering",
-   "function": "Customer Success",
-   "url": "https://jobs.ashbyhq.com/eightsleep/f8de63e3-605e-404a-98b4-5b58d9fe7bc5",
-   "posted": "2026-08-25",
    "source": "ashby"
   },
   {
@@ -1730,19 +1691,6 @@
    "function": "Design",
    "url": "https://jobs.ashbyhq.com/eightsleep/b2b63e84-eff9-43b3-b5f9-1c20b2b8a4cf",
    "posted": "2026-12-14",
-   "source": "ashby"
-  },
-  {
-   "company": "Eight Sleep",
-   "website": "https://www.eightsleep.com",
-   "sector": "People Ops",
-   "title": "Senior Electrical Engineer, New Product Development",
-   "location": "San Francisco",
-   "workplace": "On-site",
-   "team": "Hardware Engineering",
-   "function": "Engineering",
-   "url": "https://jobs.ashbyhq.com/eightsleep/f3d5bbba-ed39-4ab5-8f7c-a556eefb8ffa",
-   "posted": "2026-09-17",
    "source": "ashby"
   },
   {
@@ -2634,11 +2582,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive",
-   "location": "San Francisco, California, United States",
+   "location": "Austin, Texas, United States",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8039684003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8039683003",
    "posted": "2026-10-20",
    "source": "greenhouse"
   },
@@ -2660,11 +2608,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive",
-   "location": "Austin, Texas, United States",
+   "location": "San Francisco, California, United States",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8039683003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8039684003",
    "posted": "2026-10-20",
    "source": "greenhouse"
   },
@@ -2711,6 +2659,19 @@
    "company": "Paystand",
    "website": "https://paystand.com",
    "sector": "Fintech",
+   "title": "Associate Customer Success Manager",
+   "location": "Santa Cruz, California, United States",
+   "workplace": "",
+   "team": "Customer Success",
+   "function": "Customer Success",
+   "url": "https://paystand.com/job-listing/?gh_jid=8232927003",
+   "posted": "2026-12-15",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Paystand",
+   "website": "https://paystand.com",
+   "sector": "Fintech",
    "title": "Channels Partner Manager, Netsuite",
    "location": "Austin, Texas, United States; Minneapolis, Minnesota, United States; Remote; Santa Cruz, California, United States",
    "workplace": "Remote",
@@ -2751,12 +2712,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Implementation Specialist",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Hermosillo, Sonora, Mexico",
    "workplace": "",
    "team": "",
    "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
-   "posted": "2026-10-26",
+   "url": "https://paystand.com/job-listing/?gh_jid=8218477003",
+   "posted": "2026-11-27",
    "source": "greenhouse"
   },
   {
@@ -2764,12 +2725,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Implementation Specialist",
-   "location": "Hermosillo, Sonora, Mexico",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "",
    "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218477003",
-   "posted": "2026-11-27",
+   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
+   "posted": "2026-10-26",
    "source": "greenhouse"
   },
   {
@@ -2783,6 +2744,19 @@
    "function": "Marketing",
    "url": "https://paystand.com/job-listing/?gh_jid=8216728003",
    "posted": "2026-11-25",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Paystand",
+   "website": "https://paystand.com",
+   "sector": "Fintech",
+   "title": "Product Owner",
+   "location": "Guadalajara, Jalisco, Mexico",
+   "workplace": "",
+   "team": "",
+   "function": "Product",
+   "url": "https://paystand.com/job-listing/?gh_jid=8209491003",
+   "posted": "2026-12-15",
    "source": "greenhouse"
   },
   {
@@ -2815,26 +2789,13 @@
    "company": "Paystand",
    "website": "https://paystand.com",
    "sector": "Fintech",
-   "title": "Senior Account Executive",
-   "location": "Austin, Texas, United States",
+   "title": "Sales Enablement Manager",
+   "location": "Austin, Texas, United States; Minneapolis, Minnesota, United States; San Francisco, California, United States; Santa Cruz, California, United States",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8046211003",
-   "posted": "2026-10-27",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Senior Account Executive",
-   "location": "Minneapolis, Minnesota, United States",
-   "workplace": "",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8046210003",
-   "posted": "2026-10-27",
+   "url": "https://paystand.com/job-listing/?gh_jid=7984797003",
+   "posted": "2026-12-15",
    "source": "greenhouse"
   },
   {
@@ -2855,6 +2816,19 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Senior Account Executive",
+   "location": "Austin, Texas, United States",
+   "workplace": "",
+   "team": "Sales",
+   "function": "Sales",
+   "url": "https://paystand.com/job-listing/?gh_jid=8046211003",
+   "posted": "2026-10-27",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Paystand",
+   "website": "https://paystand.com",
+   "sector": "Fintech",
+   "title": "Senior Account Executive",
    "location": "San Francisco, California, United States",
    "workplace": "",
    "team": "Sales",
@@ -2867,26 +2841,13 @@
    "company": "Paystand",
    "website": "https://paystand.com",
    "sector": "Fintech",
-   "title": "Senior Fullstack Engineer",
-   "location": "Hermosillo, Sonora, Mexico",
+   "title": "Senior Account Executive",
+   "location": "Minneapolis, Minnesota, United States",
    "workplace": "",
-   "team": "Engineering",
-   "function": "Engineering",
-   "url": "https://paystand.com/job-listing/?gh_jid=7905193003",
-   "posted": "2026-09-24",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Technical Support Analyst",
-   "location": "Guadalajara, Jalisco, Mexico",
-   "workplace": "",
-   "team": "Support",
-   "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
-   "posted": "2026-11-27",
+   "team": "Sales",
+   "function": "Sales",
+   "url": "https://paystand.com/job-listing/?gh_jid=8046210003",
+   "posted": "2026-10-27",
    "source": "greenhouse"
   },
   {
@@ -2899,6 +2860,19 @@
    "team": "Support",
    "function": "Customer Success",
    "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
+   "posted": "2026-11-27",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Paystand",
+   "website": "https://paystand.com",
+   "sector": "Fintech",
+   "title": "Technical Support Analyst",
+   "location": "Guadalajara, Jalisco, Mexico",
+   "workplace": "",
+   "team": "Support",
+   "function": "Customer Success",
+   "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
    "posted": "2026-11-27",
    "source": "greenhouse"
   },
@@ -3036,19 +3010,6 @@
    "company": "Vitable",
    "website": "https://vitablehealth.com",
    "sector": "People Ops",
-   "title": "Head of Marketing",
-   "location": "Remote",
-   "workplace": "Remote",
-   "team": "GTM",
-   "function": "Marketing",
-   "url": "https://jobs.ashbyhq.com/vitable/f50074cb-d0a7-401f-9b4e-8625904b9d8f",
-   "posted": "2026-12-09",
-   "source": "ashby"
-  },
-  {
-   "company": "Vitable",
-   "website": "https://vitablehealth.com",
-   "sector": "People Ops",
    "title": "Sales Development Representative",
    "location": "Remote",
    "workplace": "Remote",
@@ -3126,7 +3087,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Emerge Career",
@@ -3134,7 +3095,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Heru",
@@ -3142,7 +3103,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Measured",
@@ -3150,7 +3111,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "OnTop",
@@ -3158,7 +3119,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Zoe Financial",
@@ -3166,7 +3127,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Bankjoy",
@@ -3174,7 +3135,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Blissway",
@@ -3182,15 +3143,15 @@
    "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
-   "jobs": 39,
+   "jobs": 37,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Daybreak Health",
@@ -3198,15 +3159,15 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Eight Sleep",
    "source": "ashby",
-   "jobs": 33,
+   "jobs": 31,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Esusu",
@@ -3222,7 +3183,7 @@
    "jobs": 28,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "FlutterFlow",
@@ -3230,7 +3191,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "LoanWell",
@@ -3238,7 +3199,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "OutRival",
@@ -3246,15 +3207,15 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Paystand",
    "source": "greenhouse",
-   "jobs": 22,
+   "jobs": 24,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "QuickNode",
@@ -3262,7 +3223,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Squire",
@@ -3270,7 +3231,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Tabz",
@@ -3278,15 +3239,15 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Vitable",
    "source": "ashby",
-   "jobs": 7,
+   "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "company": "Afriex",
