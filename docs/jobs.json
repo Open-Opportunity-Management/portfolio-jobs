@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T14:23:52Z",
- "job_count": 236,
+ "updated": "2026-12-17T14:26:34Z",
+ "job_count": 229,
  "company_count": 23,
  "jobs": [
   {
@@ -1052,7 +1052,7 @@
    "workplace": "",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312132007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312138007",
    "posted": "2026-11-30",
    "source": "greenhouse"
   },
@@ -1065,7 +1065,7 @@
    "workplace": "",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312138007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312132007",
    "posted": "2026-11-30",
    "source": "greenhouse"
   },
@@ -1092,6 +1092,19 @@
    "team": "Clinical",
    "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267944007",
+   "posted": "2026-10-16",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
+   "location": "California (Remote)",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5256129007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1131,19 +1144,6 @@
    "team": "Clinical",
    "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
-   "posted": "2026-10-16",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
-   "location": "California (Remote)",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5256129007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1208,6 +1208,19 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5275710007",
+   "posted": "2026-10-26",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (LCSW, LPCC, LMFT) - $75-$95/Session, Work with Youth and Adults!",
+   "location": "California Remote",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5222646007",
    "posted": "2026-08-26",
    "source": "greenhouse"
@@ -1223,19 +1236,6 @@
    "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5205773007",
    "posted": "2026-08-06",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (LCSW, LPCC, LMFT) - $75-$95/Session, Work with Youth and Adults!",
-   "location": "California Remote",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5275710007",
-   "posted": "2026-10-26",
    "source": "greenhouse"
   },
   {
@@ -1286,8 +1286,8 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5286691007",
-   "posted": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5271858007",
+   "posted": "2026-10-22",
    "source": "greenhouse"
   },
   {
@@ -1299,8 +1299,8 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5271858007",
-   "posted": "2026-10-22",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5286691007",
+   "posted": "2026-11-05",
    "source": "greenhouse"
   },
   {
@@ -1996,19 +1996,6 @@
    "company": "Finix",
    "website": "https://finix.com/",
    "sector": "Fintech",
-   "title": "Compliance Director, High-Risk",
-   "location": "San Francisco, Remote",
-   "workplace": "Remote",
-   "team": "Risk and Compliance",
-   "function": "Operations",
-   "url": "https://jobs.lever.co/finix/85b80fb5-2732-48cd-8a22-2538da5379f4",
-   "posted": "2026-10-22",
-   "source": "lever"
-  },
-  {
-   "company": "Finix",
-   "website": "https://finix.com/",
-   "sector": "Fintech",
    "title": "Customer Delivery Manager",
    "location": "San Francisco",
    "workplace": "On-site",
@@ -2582,64 +2569,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive",
-   "location": "Austin, Texas, United States",
-   "workplace": "",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8039683003",
-   "posted": "2026-10-20",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Account Executive",
-   "location": "Minneapolis, Minnesota, United States",
-   "workplace": "",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=6531808003",
-   "posted": "2025-04-03",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Account Executive",
-   "location": "San Francisco, California, United States",
-   "workplace": "",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8039684003",
-   "posted": "2026-10-20",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Account Executive",
-   "location": "Santa Cruz, California, United States",
-   "workplace": "",
+   "location": "Austin, Texas, United States; Minneapolis, Minnesota, United States; Remote; San Francisco, California, United States; Santa Cruz, California, United States",
+   "workplace": "Remote",
    "team": "Sales",
    "function": "Sales",
    "url": "https://paystand.com/job-listing/?gh_jid=6505165003",
    "posted": "2025-04-03",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Account Executive – LATAM",
-   "location": "Guadalajara, Jalisco, Mexico",
-   "workplace": "",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
-   "posted": "2026-11-25",
    "source": "greenhouse"
   },
   {
@@ -2652,6 +2587,19 @@
    "team": "Sales",
    "function": "Sales",
    "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
+   "posted": "2026-11-25",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Paystand",
+   "website": "https://paystand.com",
+   "sector": "Fintech",
+   "title": "Account Executive – LATAM",
+   "location": "Guadalajara, Jalisco, Mexico",
+   "workplace": "",
+   "team": "Sales",
+   "function": "Sales",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
    "posted": "2026-11-25",
    "source": "greenhouse"
   },
@@ -2803,50 +2751,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Senior Account Executive",
-   "location": "Santa Cruz, California, United States",
-   "workplace": "",
+   "location": "Austin, Texas, United States; Minneapolis, Minnesota, United States; Remote; San Francisco, California, United States; Santa Cruz, California, United States",
+   "workplace": "Remote",
    "team": "Sales",
    "function": "Sales",
    "url": "https://paystand.com/job-listing/?gh_jid=7849145003",
-   "posted": "2026-10-27",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Senior Account Executive",
-   "location": "Austin, Texas, United States",
-   "workplace": "",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8046211003",
-   "posted": "2026-10-27",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Senior Account Executive",
-   "location": "San Francisco, California, United States",
-   "workplace": "",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8046209003",
-   "posted": "2026-10-27",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Senior Account Executive",
-   "location": "Minneapolis, Minnesota, United States",
-   "workplace": "",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8046210003",
    "posted": "2026-10-27",
    "source": "greenhouse"
   },
@@ -3087,7 +2996,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Emerge Career",
@@ -3095,7 +3004,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Heru",
@@ -3103,7 +3012,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Measured",
@@ -3111,7 +3020,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "OnTop",
@@ -3119,7 +3028,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Zoe Financial",
@@ -3127,7 +3036,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Bankjoy",
@@ -3135,7 +3044,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Blissway",
@@ -3143,15 +3052,16 @@
    "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
    "jobs": 37,
-   "ok": true,
-   "error": "",
-   "last_success": "2026-12-16"
+   "ok": false,
+   "error": "RuntimeError: Browser request refused (HTTP 429)",
+   "last_success": "2026-12-16",
+   "carried_over": true
   },
   {
    "company": "Daybreak Health",
@@ -3159,7 +3069,7 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Eight Sleep",
@@ -3167,7 +3077,7 @@
    "jobs": 31,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Esusu",
@@ -3180,10 +3090,10 @@
   {
    "company": "Finix",
    "source": "lever",
-   "jobs": 28,
+   "jobs": 27,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "FlutterFlow",
@@ -3191,7 +3101,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "LoanWell",
@@ -3199,7 +3109,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "OutRival",
@@ -3207,15 +3117,15 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Paystand",
    "source": "greenhouse",
-   "jobs": 24,
+   "jobs": 18,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "QuickNode",
@@ -3223,7 +3133,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Squire",
@@ -3231,7 +3141,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Tabz",
@@ -3239,7 +3149,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Vitable",
@@ -3247,7 +3157,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-16"
+   "last_success": "2026-12-17"
   },
   {
    "company": "Afriex",
