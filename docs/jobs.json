@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T14:26:15Z",
- "job_count": 228,
+ "updated": "2026-12-19T14:23:25Z",
+ "job_count": 230,
  "company_count": 23,
  "jobs": [
   {
@@ -475,6 +475,19 @@
    "company": "Cityblock Health",
    "website": "http://cityblock.com",
    "sector": "People Ops",
+   "title": "Assessment RN - Per diem - Hampden County",
+   "location": "MA MIC Touchdown (MA)",
+   "workplace": "",
+   "team": "",
+   "function": "Other",
+   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MA-MIC-Touchdown-MA/Assessment-RN---Per-diem-Hampden-County_R-1789",
+   "posted": "",
+   "source": "workday"
+  },
+  {
+   "company": "Cityblock Health",
+   "website": "http://cityblock.com",
+   "sector": "People Ops",
    "title": "Associate, Workforce Architecture",
    "location": "USA",
    "workplace": "",
@@ -585,6 +598,19 @@
    "team": "",
    "function": "Other",
    "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/Greensboro-Hub-NC/Community-Health-Partner---Greensboro-NC_R-1740",
+   "posted": "",
+   "source": "workday"
+  },
+  {
+   "company": "Cityblock Health",
+   "website": "http://cityblock.com",
+   "sector": "People Ops",
+   "title": "Community Health Partner - Hampden County",
+   "location": "MA MIC Touchdown (MA)",
+   "workplace": "",
+   "team": "",
+   "function": "Other",
+   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MA-MIC-Touchdown-MA/Community-Health-Partner---Hampden-County_R-1791",
    "posted": "",
    "source": "workday"
   },
@@ -813,6 +839,19 @@
    "company": "Cityblock Health",
    "website": "http://cityblock.com",
    "sector": "People Ops",
+   "title": "RN Care Manager - Hampden County",
+   "location": "MA MIC Touchdown (MA)",
+   "workplace": "",
+   "team": "",
+   "function": "Other",
+   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MA-MIC-Touchdown-MA/RN-Care-Manager---Hampden-County_R-1790",
+   "posted": "",
+   "source": "workday"
+  },
+  {
+   "company": "Cityblock Health",
+   "website": "http://cityblock.com",
+   "sector": "People Ops",
    "title": "RN Care Manager- North Carolina- Hybrid",
    "location": "7 Locations",
    "workplace": "",
@@ -832,19 +871,6 @@
    "team": "",
    "function": "Other",
    "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/South-Holland-IL/RN-Case-Manager--RNCM----Hybrid----Cook-County-OR-Will-County_R-1753",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
-   "title": "RN Case Manager - Middlesex, MA - HYBRID",
-   "location": "Middlesex County, MA",
-   "workplace": "",
-   "team": "",
-   "function": "Other",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/Middlesex-County-MA/RN-Case-Manager---Middlesex_R-1700",
    "posted": "",
    "source": "workday"
   },
@@ -1984,12 +2010,25 @@
    "website": "https://finix.com/",
    "sector": "Fintech",
    "title": "Customer Delivery Manager",
-   "location": "San Francisco",
+   "location": "San Francisco, Remote",
    "workplace": "On-site",
    "team": "Customer Success",
    "function": "Customer Success",
    "url": "https://jobs.lever.co/finix/d6544849-9fa4-4a52-93df-4e1cb1c5f071",
    "posted": "2025-11-21",
+   "source": "lever"
+  },
+  {
+   "company": "Finix",
+   "website": "https://finix.com/",
+   "sector": "Fintech",
+   "title": "Director, Enterprise Sales",
+   "location": "San Francisco, Orlando",
+   "workplace": "On-site",
+   "team": "Sales",
+   "function": "Sales",
+   "url": "https://jobs.lever.co/finix/cfb6e7ac-c67a-4a23-bc0f-6c916fa5aea2",
+   "posted": "2026-10-08",
    "source": "lever"
   },
   {
@@ -2016,19 +2055,6 @@
    "function": "Sales",
    "url": "https://jobs.lever.co/finix/69689009-2e54-466b-85c7-a7e5cb44b464",
    "posted": "2026-08-17",
-   "source": "lever"
-  },
-  {
-   "company": "Finix",
-   "website": "https://finix.com/",
-   "sector": "Fintech",
-   "title": "Manager, Enterprise Sales",
-   "location": "San Francisco, Orlando",
-   "workplace": "On-site",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://jobs.lever.co/finix/cfb6e7ac-c67a-4a23-bc0f-6c916fa5aea2",
-   "posted": "2026-10-08",
    "source": "lever"
   },
   {
@@ -2120,19 +2146,6 @@
    "function": "People",
    "url": "https://jobs.lever.co/finix/7c1bbb05-af2e-4766-ad03-f6c474f05aba",
    "posted": "2026-05-05",
-   "source": "lever"
-  },
-  {
-   "company": "Finix",
-   "website": "https://finix.com/",
-   "sector": "Fintech",
-   "title": "Senior Creative & Design Manager",
-   "location": "San Francisco",
-   "workplace": "On-site",
-   "team": "Marketing",
-   "function": "Design",
-   "url": "https://jobs.lever.co/finix/5a0acfa0-9ff7-4bb0-b59c-d98c9da20e44",
-   "posted": "2026-09-28",
    "source": "lever"
   },
   {
@@ -2289,6 +2302,19 @@
    "function": "Sales",
    "url": "https://jobs.lever.co/finix/7f883db9-3169-4eb5-8488-9a27d027a6c2",
    "posted": "2025-09-11",
+   "source": "lever"
+  },
+  {
+   "company": "Finix",
+   "website": "https://finix.com/",
+   "sector": "Fintech",
+   "title": "Underwriting Analyst",
+   "location": "Remote",
+   "workplace": "Remote",
+   "team": "Payment Operations",
+   "function": "Operations",
+   "url": "https://jobs.lever.co/finix/70eec39d-e94c-469f-b2f1-595a208da095",
+   "posted": "2023-10-25",
    "source": "lever"
   },
   {
@@ -2983,7 +3009,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Emerge Career",
@@ -2991,7 +3017,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Heru",
@@ -2999,7 +3025,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Measured",
@@ -3007,15 +3033,16 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "OnTop",
    "source": "scrape",
    "jobs": 1,
-   "ok": true,
-   "error": "",
-   "last_success": "2026-12-18"
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.getontop.com/open-roles\", waiting until \"networkidle\"\n (using spreadsheet rows instead, if any)",
+   "last_success": "2026-12-18",
+   "carried_over": true
   },
   {
    "company": "Zoe Financial",
@@ -3023,7 +3050,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Bankjoy",
@@ -3031,7 +3058,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Blissway",
@@ -3039,15 +3066,15 @@
    "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
-   "jobs": 35,
+   "jobs": 37,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Daybreak Health",
@@ -3055,7 +3082,7 @@
    "jobs": 35,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Eight Sleep",
@@ -3063,7 +3090,7 @@
    "jobs": 31,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Esusu",
@@ -3079,7 +3106,7 @@
    "jobs": 27,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "FlutterFlow",
@@ -3087,7 +3114,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "LoanWell",
@@ -3095,7 +3122,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "OutRival",
@@ -3103,7 +3130,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Paystand",
@@ -3111,7 +3138,7 @@
    "jobs": 17,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "QuickNode",
@@ -3119,7 +3146,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Squire",
@@ -3127,7 +3154,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Tabz",
@@ -3135,7 +3162,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Vitable",
@@ -3143,7 +3170,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-18"
+   "last_success": "2026-12-19"
   },
   {
    "company": "Afriex",
