@@ -5,9 +5,9 @@ A searchable page of open jobs at portfolio companies. It refreshes itself every
 **How it works**
 
 - `companies.csv` lists every company on the board and where its jobs come from.
-- For 15 companies, a script pulls jobs each day from their hiring systems (Greenhouse, Lever, Ashby, Workable, Breezy, Workday) or, for Esusu, from its own jobs feed.
+- For 14 companies, a script pulls jobs each day from their hiring systems (Greenhouse, Lever, Ashby, Workable, Breezy, Workday).
 - For 7 companies with no feed, a headless browser reads their careers pages each day using the rules in `scrapers.json`.
-- For the remaining 5 (Atomic, Coworked, Lumu, Subject, Furl), jobs are typed into `manual_jobs.csv`, which should be refreshed before each newsletter.
+- For the remaining 6 (Atomic, Coworked, Esusu, Lumu, Subject, Furl), jobs are typed into `manual_jobs.csv`, which should be refreshed before each newsletter.
 - The page itself is in the `docs` folder. Applications always go to the company's own site.
 
 ---
@@ -65,18 +65,19 @@ To use something like `jobs.theopportunityfund.com`:
 
 ### If you get an email that the refresh failed
 
-Sites sometimes have a bad day, so the board has a safety net: if a company's jobs can't be read but were read successfully in the last 3 days, the board keeps showing that company's most recent jobs, and no email is sent. You only get an email when a company has failed for longer than that, or has never worked.
+Sites sometimes have a bad day, so the board has a safety net: if a company's jobs can't be read but were read successfully in the last 7 days, the board keeps showing that company's most recent jobs, and no email is sent. You only get an email when a company has failed for longer than that, or has never worked.
 
 When you do get one, open the failed run on the **Actions** tab and expand **Collect jobs** to see which company failed and why. Usually the company switched hiring systems, renamed its account, or redesigned its careers page; update that company's row in `companies.csv` (or its rule in `scrapers.json`). For a scraped page, the message also says what the page showed, which makes it easy to spot a security check.
 
 ### Updating the spreadsheet companies (before each newsletter, ~5 minutes)
 
-Five companies post jobs where automated reading is blocked (Built In, Wellfound, or a site security check), or have no jobs right now:
+Six companies post jobs where automated reading is blocked (Built In, Wellfound, or a site security check), or have no jobs right now:
 
 | Company | Check here |
 |---|---|
 | Atomic | builtin.com/company/atomic-invest/jobs |
 | Coworked | builtin.com/company/coworked-inc/jobs |
+| Esusu | esusurent.com/careers |
 | Lumu | lumu.io/careers |
 | Subject | wellfound.com/company/trysubject/jobs |
 | Furl | furl.ai/careers |

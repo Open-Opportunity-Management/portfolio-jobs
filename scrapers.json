@@ -43,14 +43,11 @@
   },
   "Afriex": {
     "url": "https://www.afriex.com/careers",
-    "cards": ".job-dropdown, a.job-details-new",
-    "title": "h3.job-title-new",
-    "location": ".job-meta, .country-text-career",
-    "location_regex": [
-      "Location:\\s*([^|]+)",
-      "\\|\\s*([^|]+)$"
-    ],
-    "link": "self_or_page"
+    "within": ".roles",
+    "cards": ".cro",
+    "title": "b",
+    "team": "small",
+    "link": "page"
   },
   "Zoe Financial": {
     "url": "https://zoefinancial.com/careers",
