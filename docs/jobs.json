@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:25:06Z",
+ "updated": "2026-12-21T14:24:55Z",
  "job_count": 228,
  "company_count": 23,
  "jobs": [
@@ -2974,7 +2974,7 @@
    "source": "scrape",
    "jobs": 0,
    "ok": false,
-   "error": "Found 0 jobs. Page title: \"Careers | Afriex\". Page starts: \"Products Personal Developers Company Resources Log In Create Account Join us at Afriex Come help us shape the future of \" (using spreadsheet rows instead, if any)",
+   "error": "Found 0 jobs. Page title: \"Careers | Afriex\". Page starts: \"Products Personal Developers Company Resources Log In Create Account Local accounts forglobal business. Join us at Afrie\" (using spreadsheet rows instead, if any)",
    "last_success": "2026-12-11"
   },
   {
@@ -2983,7 +2983,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Emerge Career",
@@ -2991,7 +2991,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Heru",
@@ -2999,7 +2999,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Measured",
@@ -3007,7 +3007,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "OnTop",
@@ -3015,7 +3015,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Zoe Financial",
@@ -3023,7 +3023,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Bankjoy",
@@ -3031,7 +3031,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Blissway",
@@ -3039,7 +3039,7 @@
    "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Cityblock Health",
@@ -3047,7 +3047,7 @@
    "jobs": 37,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Daybreak Health",
@@ -3055,7 +3055,7 @@
    "jobs": 35,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Eight Sleep",
@@ -3063,7 +3063,7 @@
    "jobs": 31,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Esusu",
@@ -3071,7 +3071,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Finix",
@@ -3079,7 +3079,7 @@
    "jobs": 27,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "FlutterFlow",
@@ -3087,7 +3087,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "LoanWell",
@@ -3095,7 +3095,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "OutRival",
@@ -3103,7 +3103,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Paystand",
@@ -3111,7 +3111,7 @@
    "jobs": 17,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "QuickNode",
@@ -3119,7 +3119,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Squire",
@@ -3127,7 +3127,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Tabz",
@@ -3135,7 +3135,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Vitable",
@@ -3143,7 +3143,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "company": "Afriex",
