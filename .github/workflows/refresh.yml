@@ -51,7 +51,12 @@ jobs:
             echo "No changes to publish."
           else
             git commit -m "Refresh jobs $(date -u +%Y-%m-%d)"
-            git push
+            # If someone committed while this ran, catch up with their change, then save.
+            for attempt in 1 2 3; do
+              git pull --rebase origin main && git push && exit 0
+              sleep 10
+            done
+            exit 1
           fi
 
       - name: Flag feeds that failed
