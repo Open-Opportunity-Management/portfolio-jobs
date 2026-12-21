@@ -63,11 +63,13 @@ To use something like `jobs.theopportunityfund.com`:
 
 ## Day to day
 
-### If you get an email that the refresh failed
+### Failure alerts
 
-Sites sometimes have a bad day, so the board has a safety net: if a company's jobs can't be read but were read successfully in the last 7 days, the board keeps showing that company's most recent jobs, and no email is sent. You only get an email when a company has failed for longer than that, or has never worked.
+When a refresh fails, it opens an issue titled **Job board refresh failed** on the repository's Issues tab, naming the company and the reason. GitHub emails everyone watching the repository about it. To get these emails, click **Watch** at the top of the repository and choose **All Activity** (or **Custom → Issues**). If it fails again before it's fixed, the same issue gets a comment instead of a new issue, and the next successful refresh closes it automatically. If the Issues tab is missing, turn it on under **Settings → General → Features → Issues**.
 
-When you do get one, open the failed run on the **Actions** tab and expand **Collect jobs** to see which company failed and why. Usually the company switched hiring systems, renamed its account, or redesigned its careers page; update that company's row in `companies.csv` (or its rule in `scrapers.json`). For a scraped page, the message also says what the page showed, which makes it easy to spot a security check.
+Sites sometimes have a bad day, so the board has a safety net: if a company's jobs can't be read but were read successfully in the last 7 days, the board keeps showing that company's most recent jobs, and no alert is sent. You only get an alert when a company has failed for longer than that, or has never worked.
+
+When you do get one, open the run linked in the issue (or the failed run on the **Actions** tab) and expand **Collect jobs** to see which company failed and why. Usually the company switched hiring systems, renamed its account, or redesigned its careers page; update that company's row in `companies.csv` (or its rule in `scrapers.json`). For a scraped page, the message also says what the page showed, which makes it easy to spot a security check.
 
 ### Updating the spreadsheet companies (before each newsletter, ~5 minutes)
 
