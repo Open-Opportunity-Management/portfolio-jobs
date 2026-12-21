@@ -14,10 +14,16 @@ on:
 
 permissions:
   contents: write
+  issues: write   # to open and close "refresh failed" alerts
 
 concurrency:
   group: refresh-job-board
   cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+  ALERT_LABEL: job-board-alert
 
 jobs:
   refresh:
@@ -40,7 +46,8 @@ jobs:
       - name: Collect jobs
         id: build
         continue-on-error: true
-        run: python scripts/build_jobs.py
+        shell: bash
+        run: python scripts/build_jobs.py | tee build.log
 
       - name: Publish updated jobs
         run: |
@@ -58,6 +65,42 @@ jobs:
             done
             exit 1
           fi
+
+      # Everyone watching the repository is emailed when an issue opens, gets a comment or closes.
+      - name: Alert watchers that the refresh failed
+        if: always() && (failure() || steps.build.outcome == 'failure')
+        run: |
+          gh label create "$ALERT_LABEL" --color D93F0B --description "Job board refresh failed" 2>/dev/null || true
+          DETAILS=$(sed -n '/source(s) failed:/,$p' build.log 2>/dev/null)
+          if [ -z "$DETAILS" ]; then
+            DETAILS="A step other than collecting jobs failed (for example the tests or publishing). Open the run below for details."
+          fi
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          {
+            echo "The job board refresh failed on $(date -u +%Y-%m-%d). The board still shows every company that worked."
+            echo
+            echo '```'
+            echo "$DETAILS"
+            echo '```'
+            echo
+            echo "Run details: $RUN_URL"
+            echo
+            echo "This issue closes automatically after the next successful refresh."
+          } > alert.md
+          OPEN=$(gh issue list --label "$ALERT_LABEL" --state open --json number --jq '.[0].number')
+          if [ -n "$OPEN" ]; then
+            gh issue comment "$OPEN" --body-file alert.md
+          else
+            gh issue create --title "Job board refresh failed" --label "$ALERT_LABEL" --body-file alert.md
+          fi
+
+      - name: Close alerts after a successful refresh
+        if: success() && steps.build.outcome == 'success'
+        run: |
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          for n in $(gh issue list --label "$ALERT_LABEL" --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Resolved: the refresh on $(date -u +%Y-%m-%d) succeeded. $RUN_URL"
+          done
 
       - name: Flag feeds that failed
         if: steps.build.outcome == 'failure'
