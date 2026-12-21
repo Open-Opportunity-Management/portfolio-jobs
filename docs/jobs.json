@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:24:55Z",
+ "updated": "2026-12-21T17:50:51Z",
  "job_count": 228,
  "company_count": 23,
  "jobs": [
@@ -7,40 +7,14 @@
    "company": "Afriex",
    "website": "https://www.afriex.com/",
    "sector": "Fintech",
-   "title": "Corporate FX Specialist",
-   "location": "Lagos, Nigeria",
-   "workplace": "Hybrid",
-   "team": "Sales",
-   "function": "Finance",
-   "url": "https://www.afriex.com/careers",
-   "posted": "2026-10-30",
-   "source": "manual"
-  },
-  {
-   "company": "Afriex",
-   "website": "https://www.afriex.com/",
-   "sector": "Fintech",
-   "title": "Customer Support Associate",
-   "location": "Côte d'Ivoire; Cameroon",
-   "workplace": "Remote",
-   "team": "Customer Success",
-   "function": "Customer Success",
-   "url": "https://afriexinc.applytojob.com/apply/GGpkO8PoS4/Customer-Support-Associate-Cte-DIvoire",
-   "posted": "2026-10-30",
-   "source": "manual"
-  },
-  {
-   "company": "Afriex",
-   "website": "https://www.afriex.com/",
-   "sector": "Fintech",
    "title": "Sales Operations Executive",
-   "location": "Lagos, Nigeria",
-   "workplace": "Hybrid",
-   "team": "Sales",
+   "location": "",
+   "workplace": "",
+   "team": "",
    "function": "Sales",
    "url": "https://www.afriex.com/careers",
-   "posted": "2026-10-30",
-   "source": "manual"
+   "posted": "",
+   "source": "scrape"
   },
   {
    "company": "Atomic",
@@ -1104,6 +1078,19 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
+   "posted": "2026-10-16",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
+   "location": "California (Remote)",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
    "posted": "2026-10-16",
    "source": "greenhouse"
@@ -1138,25 +1125,12 @@
    "company": "Daybreak Health",
    "website": "https://www.daybreakhealth.com/",
    "sector": "People Ops",
-   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
-   "location": "California (Remote)",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
-   "posted": "2026-10-16",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
    "title": "Licensed Therapist (California License Required)",
    "location": "Remote US Nationwide",
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302460007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302422007",
    "posted": "2026-11-19",
    "source": "greenhouse"
   },
@@ -1182,7 +1156,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302422007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302441007",
    "posted": "2026-11-19",
    "source": "greenhouse"
   },
@@ -1195,21 +1169,8 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302441007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302460007",
    "posted": "2026-11-19",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (LCSW, LPCC, LMFT) - $75-$95/Session, Work with Youth and Adults!",
-   "location": "California Remote",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5205773007",
-   "posted": "2026-08-06",
    "source": "greenhouse"
   },
   {
@@ -1236,6 +1197,19 @@
    "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5275710007",
    "posted": "2026-10-26",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (LCSW, LPCC, LMFT) - $75-$95/Session, Work with Youth and Adults!",
+   "location": "California Remote",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5205773007",
+   "posted": "2026-08-06",
    "source": "greenhouse"
   },
   {
@@ -1338,7 +1312,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312079007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312080007",
    "posted": "2026-12-01",
    "source": "greenhouse"
   },
@@ -1351,7 +1325,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312080007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5312079007",
    "posted": "2026-12-01",
    "source": "greenhouse"
   },
@@ -1905,40 +1879,66 @@
    "company": "Esusu",
    "website": "https://esusurent.com",
    "sector": "Fintech",
-   "title": "Account Specialist (PH)",
-   "location": "Philippines",
+   "title": "Account Executive, Esusu Identity Services",
+   "location": "United States",
    "workplace": "Remote",
-   "team": "Account Management",
-   "function": "Other",
-   "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/582496b2-71ee-4cd3-bce9-de955679c9c8/overview",
-   "posted": "2026-11-16",
-   "source": "esusu"
+   "team": "Sales",
+   "function": "Sales",
+   "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/013b8004-16c5-4e27-a657-da5fb6824f42/overview",
+   "posted": "2026-10-30",
+   "source": "manual"
   },
   {
    "company": "Esusu",
    "website": "https://esusurent.com",
    "sector": "Fintech",
-   "title": "Accounts Receivable Specialist (US/PH Contractor)",
+   "title": "Account Specialist",
+   "location": "Philippines",
+   "workplace": "Remote",
+   "team": "Customer Success",
+   "function": "Customer Success",
+   "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/582496b2-71ee-4cd3-bce9-de955679c9c8/overview",
+   "posted": "2026-12-04",
+   "source": "manual"
+  },
+  {
+   "company": "Esusu",
+   "website": "https://esusurent.com",
+   "sector": "Fintech",
+   "title": "Accounts Receivable Specialist",
    "location": "United States; Philippines",
    "workplace": "Remote",
    "team": "Finance",
-   "function": "Operations",
+   "function": "Finance",
    "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/715bb38f-8cc0-4388-97c1-92aae3a939da/overview",
-   "posted": "2026-11-16",
-   "source": "esusu"
+   "posted": "2026-12-04",
+   "source": "manual"
   },
   {
    "company": "Esusu",
    "website": "https://esusurent.com",
    "sector": "Fintech",
-   "title": "Customer Service Specialist (PH)",
+   "title": "Customer Service Specialist",
    "location": "Philippines",
    "workplace": "Remote",
-   "team": "Operations",
+   "team": "Customer Success",
    "function": "Customer Success",
    "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/47e7d413-b421-4cdb-98f4-44c6037f60bc/overview",
-   "posted": "2026-08-06",
-   "source": "esusu"
+   "posted": "2026-10-30",
+   "source": "manual"
+  },
+  {
+   "company": "Esusu",
+   "website": "https://esusurent.com",
+   "sector": "Fintech",
+   "title": "Loan Operations Manager",
+   "location": "",
+   "workplace": "Remote",
+   "team": "Operations",
+   "function": "Operations",
+   "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/ef8a4288-6043-4e8e-b0eb-4e5feb227a73/overview",
+   "posted": "2026-10-30",
+   "source": "manual"
   },
   {
    "company": "Esusu",
@@ -1947,11 +1947,11 @@
    "title": "Senior Revenue Operations Specialist",
    "location": "Philippines",
    "workplace": "Remote",
-   "team": "Revenue Operations",
+   "team": "Operations",
    "function": "Sales",
    "url": "https://jobs.deel.com/b5e3689c-100a-472f-a2ad-4409cf300896/job-details/673d6a56-2342-483d-b261-a5e12be2e425/overview",
-   "posted": "2026-07-01",
-   "source": "esusu"
+   "posted": "2026-10-30",
+   "source": "manual"
   },
   {
    "company": "Finix",
@@ -2634,12 +2634,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Implementation Specialist",
-   "location": "Hermosillo, Sonora, Mexico",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "",
    "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218477003",
-   "posted": "2026-11-27",
+   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
+   "posted": "2026-10-26",
    "source": "greenhouse"
   },
   {
@@ -2647,12 +2647,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Implementation Specialist",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Hermosillo, Sonora, Mexico",
    "workplace": "",
    "team": "",
    "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
-   "posted": "2026-10-26",
+   "url": "https://paystand.com/job-listing/?gh_jid=8218477003",
+   "posted": "2026-11-27",
    "source": "greenhouse"
   },
   {
@@ -2738,11 +2738,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Technical Support Analyst",
-   "location": "Hermosillo, Sonora, Mexico",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "Support",
    "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
    "posted": "2026-11-27",
    "source": "greenhouse"
   },
@@ -2751,11 +2751,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Technical Support Analyst",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Hermosillo, Sonora, Mexico",
    "workplace": "",
    "team": "Support",
    "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
    "posted": "2026-11-27",
    "source": "greenhouse"
   },
@@ -2972,10 +2972,10 @@
   {
    "company": "Afriex",
    "source": "scrape",
-   "jobs": 0,
-   "ok": false,
-   "error": "Found 0 jobs. Page title: \"Careers | Afriex\". Page starts: \"Products Personal Developers Company Resources Log In Create Account Local accounts forglobal business. Join us at Afrie\" (using spreadsheet rows instead, if any)",
-   "last_success": "2026-12-11"
+   "jobs": 1,
+   "ok": true,
+   "error": "",
+   "last_success": "2026-12-21"
   },
   {
    "company": "Ellis",
@@ -3066,14 +3066,6 @@
    "last_success": "2026-12-21"
   },
   {
-   "company": "Esusu",
-   "source": "esusu",
-   "jobs": 4,
-   "ok": true,
-   "error": "",
-   "last_success": "2026-12-21"
-  },
-  {
    "company": "Finix",
    "source": "lever",
    "jobs": 27,
@@ -3146,13 +3138,6 @@
    "last_success": "2026-12-21"
   },
   {
-   "company": "Afriex",
-   "source": "manual",
-   "jobs": 3,
-   "ok": true,
-   "error": ""
-  },
-  {
    "company": "Atomic",
    "source": "manual",
    "jobs": 13,
@@ -3163,6 +3148,13 @@
    "company": "Coworked",
    "source": "manual",
    "jobs": 2,
+   "ok": true,
+   "error": ""
+  },
+  {
+   "company": "Esusu",
+   "source": "manual",
+   "jobs": 6,
    "ok": true,
    "error": ""
   },
