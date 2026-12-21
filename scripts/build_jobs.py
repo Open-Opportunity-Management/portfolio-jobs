@@ -33,7 +33,7 @@ OUT_JSON = ROOT / "docs" / "jobs.json"
 TIMEOUT = 30
 USER_AGENT = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
               "Chrome/124.0 Safari/537.36 PortfolioJobBoard/1.0")
-CARRY_OVER_DAYS = 3  # keep a company's last good jobs this long if its source fails
+CARRY_OVER_DAYS = 7  # keep a company's last good jobs this long if its source fails
 
 
 # --------------------------------------------------------------------------- #
