@@ -93,13 +93,11 @@ class ScraperTests(unittest.TestCase):
         self.assertEqual(jobs[1]["location"], "CDMX / Remoto")
         self.assertEqual(jobs[0]["team"], "Ingeniería")
 
-    def test_afriex_merges_tabs_and_locations(self):
-        jobs = {j["title"]: j for j in self.jobs("Afriex")}
-        self.assertEqual(set(jobs), {"Corporate FX Specialist (Relationship Management)",
-                                     "Customer Support Associate"})
-        self.assertEqual(jobs["Corporate FX Specialist (Relationship Management)"]["url"],
-                         "https://www.afriex.com/careers")  # not the broken Google Form link
-        self.assertEqual(jobs["Customer Support Associate"]["location"], "Côte d'Ivoire; Cameroon")
+    def test_afriex(self):
+        jobs = self.jobs("Afriex")
+        self.assertEqual([j["title"] for j in jobs], ["Corporate FX Specialist", "Sales Operations Executive"])
+        self.assertEqual(jobs[0]["team"], "Relationship Management")
+        self.assertEqual(jobs[0]["url"], "https://www.afriex.com/careers")
 
     def test_zoe_dedupes_layout_copies(self):
         jobs = self.jobs("Zoe Financial")
