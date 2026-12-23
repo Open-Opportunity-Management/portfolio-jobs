@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T14:24:50Z",
- "job_count": 226,
+ "updated": "2026-12-23T14:27:41Z",
+ "job_count": 222,
  "company_count": 23,
  "jobs": [
   {
@@ -394,19 +394,6 @@
    "source": "ashby"
   },
   {
-   "company": "Blissway",
-   "website": "https://www.blissway.com/",
-   "sector": "IT Infrastructure",
-   "title": "Talent Acquisition and Operations Specialist",
-   "location": "Denver, Colorado",
-   "workplace": "Remote",
-   "team": "Operations",
-   "function": "People",
-   "url": "https://jobs.ashbyhq.com/blissway/b37bb059-8412-406b-83d3-d3515a2cd64a",
-   "posted": "2026-09-30",
-   "source": "ashby"
-  },
-  {
    "company": "Cityblock Health",
    "website": "http://cityblock.com",
    "sector": "People Ops",
@@ -611,19 +598,6 @@
    "team": "",
    "function": "Other",
    "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MD---Remote/Community-Health-Partner---MD_R-1691",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
-   "title": "Director, Analytics",
-   "location": "USA",
-   "workplace": "",
-   "team": "",
-   "function": "Data",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/USA/Director--Data-Analytics_R-1456",
    "posted": "",
    "source": "workday"
   },
@@ -969,32 +943,6 @@
    "company": "Daybreak Health",
    "website": "https://www.daybreakhealth.com/",
    "sector": "People Ops",
-   "title": "Finance Analyst",
-   "location": "Remote US Nationwide",
-   "workplace": "Remote",
-   "team": "Finance",
-   "function": "Finance",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267358007",
-   "posted": "2026-10-16",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Finance Analyst",
-   "location": "Remote US Nationwide",
-   "workplace": "Remote",
-   "team": "Finance",
-   "function": "Finance",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267465007",
-   "posted": "2026-10-16",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
    "title": "LCSW, LMFT, LPCC - work with students, fully remote",
    "location": "North Carolina",
    "workplace": "",
@@ -1065,19 +1013,6 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5256129007",
-   "posted": "2026-10-16",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
-   "location": "California (Remote)",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
    "posted": "2026-10-16",
    "source": "greenhouse"
@@ -1106,6 +1041,32 @@
    "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
    "posted": "2026-10-16",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
+   "location": "California (Remote)",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5256129007",
+   "posted": "2026-10-16",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (California License Required)",
+   "location": "Remote US Nationwide",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302441007",
+   "posted": "2026-11-19",
    "source": "greenhouse"
   },
   {
@@ -1143,19 +1104,6 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302441007",
-   "posted": "2026-11-19",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (California License Required)",
-   "location": "Remote US Nationwide",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5302460007",
    "posted": "2026-11-19",
    "source": "greenhouse"
@@ -1169,8 +1117,8 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5222646007",
-   "posted": "2026-08-26",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5205773007",
+   "posted": "2026-08-06",
    "source": "greenhouse"
   },
   {
@@ -1195,8 +1143,8 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5205773007",
-   "posted": "2026-08-06",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5222646007",
+   "posted": "2026-08-26",
    "source": "greenhouse"
   },
   {
@@ -1247,7 +1195,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5333441007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5333442007",
    "posted": "2026-12-21",
    "source": "greenhouse"
   },
@@ -1260,21 +1208,8 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5333442007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5333441007",
    "posted": "2026-12-21",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Mental Health Therapist",
-   "location": "California (Remote)",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5271858007",
-   "posted": "2026-10-22",
    "source": "greenhouse"
   },
   {
@@ -1294,13 +1229,13 @@
    "company": "Daybreak Health",
    "website": "https://www.daybreakhealth.com/",
    "sector": "People Ops",
-   "title": "Remote Mental Health Therapist - LCSW, LPCC, LMFT (1099, CA)",
-   "location": "California Remote",
+   "title": "Mental Health Therapist",
+   "location": "California (Remote)",
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5287647007",
-   "posted": "2026-11-06",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5271858007",
+   "posted": "2026-10-22",
    "source": "greenhouse"
   },
   {
@@ -1314,6 +1249,19 @@
    "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5330120007",
    "posted": "2026-12-17",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Remote Mental Health Therapist - LCSW, LPCC, LMFT (1099, CA)",
+   "location": "California Remote",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5287647007",
+   "posted": "2026-11-06",
    "source": "greenhouse"
   },
   {
@@ -2958,7 +2906,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Emerge Career",
@@ -2966,7 +2914,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Heru",
@@ -2974,7 +2922,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Measured",
@@ -2982,7 +2930,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "OnTop",
@@ -2990,7 +2938,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Zoe Financial",
@@ -2998,7 +2946,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Bankjoy",
@@ -3006,31 +2954,31 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Blissway",
    "source": "ashby",
-   "jobs": 10,
+   "jobs": 9,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
-   "jobs": 36,
+   "jobs": 35,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Daybreak Health",
    "source": "greenhouse",
-   "jobs": 36,
+   "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Eight Sleep",
@@ -3038,7 +2986,7 @@
    "jobs": 31,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Finix",
@@ -3046,7 +2994,7 @@
    "jobs": 25,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "FlutterFlow",
@@ -3054,7 +3002,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "LoanWell",
@@ -3062,7 +3010,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "OutRival",
@@ -3070,7 +3018,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Paystand",
@@ -3078,7 +3026,7 @@
    "jobs": 17,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "QuickNode",
@@ -3086,7 +3034,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Squire",
@@ -3094,7 +3042,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Tabz",
@@ -3102,7 +3050,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Vitable",
@@ -3110,7 +3058,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-22"
+   "last_success": "2026-12-23"
   },
   {
    "company": "Atomic",
