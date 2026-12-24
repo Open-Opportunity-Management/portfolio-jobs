@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T14:27:41Z",
- "job_count": 222,
+ "updated": "2026-12-24T14:23:41Z",
+ "job_count": 223,
  "company_count": 23,
  "jobs": [
   {
@@ -442,6 +442,19 @@
    "team": "",
    "function": "Other",
    "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MA-MIC-Touchdown-MA/Assessment-RN---Per-diem-Hampden-County_R-1789",
+   "posted": "",
+   "source": "workday"
+  },
+  {
+   "company": "Cityblock Health",
+   "website": "http://cityblock.com",
+   "sector": "People Ops",
+   "title": "Associate Counsel, Corporate",
+   "location": "NY - Remote",
+   "workplace": "Remote",
+   "team": "",
+   "function": "Other",
+   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/NY---Remote/Associate-Counsel--Corporate_R-1777",
    "posted": "",
    "source": "workday"
   },
@@ -1013,6 +1026,19 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
+   "posted": "2026-10-16",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
+   "location": "California (Remote)",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
    "posted": "2026-10-16",
    "source": "greenhouse"
@@ -1027,19 +1053,6 @@
    "team": "Clinical",
    "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
-   "posted": "2026-10-16",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
-   "location": "California (Remote)",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -1489,6 +1502,19 @@
    "company": "Eight Sleep",
    "website": "https://www.eightsleep.com",
    "sector": "People Ops",
+   "title": "Mechanical Engineer — Atmospheric & Pressure Systems",
+   "location": "San Francisco",
+   "workplace": "On-site",
+   "team": "Hardware Engineering",
+   "function": "Engineering",
+   "url": "https://jobs.ashbyhq.com/eightsleep/a3b6fe3d-0abf-43ad-8518-150bdcd95a00",
+   "posted": "2026-12-23",
+   "source": "ashby"
+  },
+  {
+   "company": "Eight Sleep",
+   "website": "https://www.eightsleep.com",
+   "sector": "People Ops",
    "title": "Mobile iOS Software Engineer (Milan)",
    "location": "Milan, Remote - EU",
    "workplace": "Remote",
@@ -1665,6 +1691,19 @@
    "function": "Product",
    "url": "https://jobs.ashbyhq.com/eightsleep/13436736-e446-4946-bae0-f91bf0eafacc",
    "posted": "2026-12-14",
+   "source": "ashby"
+  },
+  {
+   "company": "Eight Sleep",
+   "website": "https://www.eightsleep.com",
+   "sector": "People Ops",
+   "title": "Senior Robotics Engineer — Autonomous Sleep Systems",
+   "location": "San Francisco",
+   "workplace": "On-site",
+   "team": "Hardware Engineering",
+   "function": "Engineering",
+   "url": "https://jobs.ashbyhq.com/eightsleep/efd9f492-8875-4f13-8f5f-4f2e48ea9407",
+   "posted": "2026-12-23",
    "source": "ashby"
   },
   {
@@ -2068,19 +2107,6 @@
    "function": "Engineering",
    "url": "https://jobs.lever.co/finix/6056d77a-6959-4fc9-9397-79e06b03985a",
    "posted": "2026-08-21",
-   "source": "lever"
-  },
-  {
-   "company": "Finix",
-   "website": "https://finix.com/",
-   "sector": "Fintech",
-   "title": "Senior Event Marketing Manager",
-   "location": "San Francisco",
-   "workplace": "On-site",
-   "team": "Marketing",
-   "function": "Marketing",
-   "url": "https://jobs.lever.co/finix/1c708fb7-4775-403e-a5d4-735bcb4f597f",
-   "posted": "2026-09-28",
    "source": "lever"
   },
   {
@@ -2556,19 +2582,6 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Implementation Specialist",
-   "location": "Guadalajara, Jalisco, Mexico",
-   "workplace": "",
-   "team": "",
-   "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
-   "posted": "2026-10-26",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Implementation Specialist",
    "location": "Hermosillo, Sonora, Mexico",
    "workplace": "",
    "team": "",
@@ -2581,13 +2594,13 @@
    "company": "Paystand",
    "website": "https://paystand.com",
    "sector": "Fintech",
-   "title": "Marketing Event Manager",
-   "location": "Santa Cruz, California, United States",
+   "title": "Implementation Specialist",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "",
-   "function": "Marketing",
-   "url": "https://paystand.com/job-listing/?gh_jid=8216728003",
-   "posted": "2026-11-25",
+   "function": "Other",
+   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
+   "posted": "2026-10-26",
    "source": "greenhouse"
   },
   {
@@ -2660,11 +2673,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Technical Support Analyst",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Hermosillo, Sonora, Mexico",
    "workplace": "",
    "team": "Support",
    "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
    "posted": "2026-11-27",
    "source": "greenhouse"
   },
@@ -2673,11 +2686,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Technical Support Analyst",
-   "location": "Hermosillo, Sonora, Mexico",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "Support",
    "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
    "posted": "2026-11-27",
    "source": "greenhouse"
   },
@@ -2906,7 +2919,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Emerge Career",
@@ -2914,7 +2927,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Heru",
@@ -2922,7 +2935,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Measured",
@@ -2930,7 +2943,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "OnTop",
@@ -2938,7 +2951,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Zoe Financial",
@@ -2946,7 +2959,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Bankjoy",
@@ -2954,7 +2967,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Blissway",
@@ -2962,15 +2975,15 @@
    "jobs": 9,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
-   "jobs": 35,
+   "jobs": 36,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Daybreak Health",
@@ -2978,23 +2991,23 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Eight Sleep",
    "source": "ashby",
-   "jobs": 31,
+   "jobs": 33,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Finix",
    "source": "lever",
-   "jobs": 25,
+   "jobs": 24,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "FlutterFlow",
@@ -3002,7 +3015,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "LoanWell",
@@ -3010,7 +3023,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "OutRival",
@@ -3018,15 +3031,15 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Paystand",
    "source": "greenhouse",
-   "jobs": 17,
+   "jobs": 16,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "QuickNode",
@@ -3034,7 +3047,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Squire",
@@ -3042,7 +3055,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Tabz",
@@ -3050,7 +3063,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Vitable",
@@ -3058,7 +3071,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "company": "Atomic",
