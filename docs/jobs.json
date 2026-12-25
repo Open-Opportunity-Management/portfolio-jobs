@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:23:41Z",
+ "updated": "2026-12-25T14:23:25Z",
  "job_count": 223,
  "company_count": 23,
  "jobs": [
@@ -1026,19 +1026,6 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
-   "posted": "2026-10-16",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
-   "location": "California (Remote)",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
    "posted": "2026-10-16",
    "source": "greenhouse"
@@ -1053,6 +1040,19 @@
    "team": "Clinical",
    "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
+   "posted": "2026-10-16",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
+   "location": "California (Remote)",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -2074,19 +2074,6 @@
    "company": "Finix",
    "website": "https://finix.com/",
    "sector": "Fintech",
-   "title": "Security Compliance Program Manager",
-   "location": "San Francisco",
-   "workplace": "On-site",
-   "team": "Core Engineering",
-   "function": "Operations",
-   "url": "https://jobs.lever.co/finix/39280a0e-898b-41be-aa4c-c15a066d3a31",
-   "posted": "2026-11-12",
-   "source": "lever"
-  },
-  {
-   "company": "Finix",
-   "website": "https://finix.com/",
-   "sector": "Fintech",
    "title": "Senior Business Recruiter",
    "location": "San Francisco",
    "workplace": "On-site",
@@ -2582,12 +2569,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Implementation Specialist",
-   "location": "Hermosillo, Sonora, Mexico",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "",
    "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218477003",
-   "posted": "2026-11-27",
+   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
+   "posted": "2026-10-26",
    "source": "greenhouse"
   },
   {
@@ -2595,12 +2582,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Implementation Specialist",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Hermosillo, Sonora, Mexico",
    "workplace": "",
    "team": "",
    "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
-   "posted": "2026-10-26",
+   "url": "https://paystand.com/job-listing/?gh_jid=8218477003",
+   "posted": "2026-11-27",
    "source": "greenhouse"
   },
   {
@@ -2672,13 +2659,13 @@
    "company": "Paystand",
    "website": "https://paystand.com",
    "sector": "Fintech",
-   "title": "Technical Support Analyst",
-   "location": "Hermosillo, Sonora, Mexico",
+   "title": "Senior Product Manager – Payments",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
-   "team": "Support",
-   "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
-   "posted": "2026-11-27",
+   "team": "Product",
+   "function": "Product",
+   "url": "https://paystand.com/job-listing/?gh_jid=7994557003",
+   "posted": "2026-09-17",
    "source": "greenhouse"
   },
   {
@@ -2691,6 +2678,19 @@
    "team": "Support",
    "function": "Customer Success",
    "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
+   "posted": "2026-11-27",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Paystand",
+   "website": "https://paystand.com",
+   "sector": "Fintech",
+   "title": "Technical Support Analyst",
+   "location": "Hermosillo, Sonora, Mexico",
+   "workplace": "",
+   "team": "Support",
+   "function": "Customer Success",
+   "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
    "posted": "2026-11-27",
    "source": "greenhouse"
   },
@@ -2919,7 +2919,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Emerge Career",
@@ -2927,7 +2927,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Heru",
@@ -2935,7 +2935,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Measured",
@@ -2943,7 +2943,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "OnTop",
@@ -2951,7 +2951,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Zoe Financial",
@@ -2959,7 +2959,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Bankjoy",
@@ -2967,7 +2967,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Blissway",
@@ -2975,7 +2975,7 @@
    "jobs": 9,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Cityblock Health",
@@ -2983,7 +2983,7 @@
    "jobs": 36,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Daybreak Health",
@@ -2991,7 +2991,7 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Eight Sleep",
@@ -2999,15 +2999,15 @@
    "jobs": 33,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Finix",
    "source": "lever",
-   "jobs": 24,
+   "jobs": 23,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "FlutterFlow",
@@ -3015,7 +3015,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "LoanWell",
@@ -3023,7 +3023,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "OutRival",
@@ -3031,15 +3031,15 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Paystand",
    "source": "greenhouse",
-   "jobs": 16,
+   "jobs": 17,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "QuickNode",
@@ -3047,7 +3047,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Squire",
@@ -3055,7 +3055,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Tabz",
@@ -3063,7 +3063,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Vitable",
@@ -3071,7 +3071,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "company": "Atomic",
