@@ -1,17 +1,30 @@
 {
- "updated": "2026-12-25T14:23:25Z",
- "job_count": 223,
+ "updated": "2026-12-26T14:22:52Z",
+ "job_count": 224,
  "company_count": 23,
  "jobs": [
   {
    "company": "Afriex",
    "website": "https://www.afriex.com/",
    "sector": "Fintech",
-   "title": "Sales Operations Executive",
+   "title": "Sales Development Representative (China)",
    "location": "",
    "workplace": "",
    "team": "",
    "function": "Sales",
+   "url": "https://www.afriex.com/careers",
+   "posted": "",
+   "source": "scrape"
+  },
+  {
+   "company": "Afriex",
+   "website": "https://www.afriex.com/",
+   "sector": "Fintech",
+   "title": "UX Designer",
+   "location": "",
+   "workplace": "",
+   "team": "",
+   "function": "Design",
    "url": "https://www.afriex.com/careers",
    "posted": "",
    "source": "scrape"
@@ -1026,6 +1039,19 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
+   "posted": "2026-10-16",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
+   "location": "California (Remote)",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267930007",
    "posted": "2026-10-16",
    "source": "greenhouse"
@@ -1040,19 +1066,6 @@
    "team": "Clinical",
    "function": "Clinical",
    "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267935007",
-   "posted": "2026-10-16",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Daybreak Health",
-   "website": "https://www.daybreakhealth.com/",
-   "sector": "People Ops",
-   "title": "Licensed Therapist (Adults 18-60) | Remote | California License",
-   "location": "California (Remote)",
-   "workplace": "Remote",
-   "team": "Clinical",
-   "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5267929007",
    "posted": "2026-10-16",
    "source": "greenhouse"
   },
@@ -2569,12 +2582,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Implementation Specialist",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Hermosillo, Sonora, Mexico",
    "workplace": "",
    "team": "",
    "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
-   "posted": "2026-10-26",
+   "url": "https://paystand.com/job-listing/?gh_jid=8218477003",
+   "posted": "2026-11-27",
    "source": "greenhouse"
   },
   {
@@ -2582,12 +2595,12 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Implementation Specialist",
-   "location": "Hermosillo, Sonora, Mexico",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "",
    "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218477003",
-   "posted": "2026-11-27",
+   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
+   "posted": "2026-10-26",
    "source": "greenhouse"
   },
   {
@@ -2673,11 +2686,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Technical Support Analyst",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Hermosillo, Sonora, Mexico",
    "workplace": "",
    "team": "Support",
    "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
    "posted": "2026-11-27",
    "source": "greenhouse"
   },
@@ -2686,11 +2699,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Technical Support Analyst",
-   "location": "Hermosillo, Sonora, Mexico",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "Support",
    "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
    "posted": "2026-11-27",
    "source": "greenhouse"
   },
@@ -2907,11 +2920,10 @@
   {
    "company": "Afriex",
    "source": "scrape",
-   "jobs": 1,
-   "ok": false,
-   "error": "Found 0 jobs. Page title: \"Careers | Afriex\". Page starts: \"Products Personal Developers Company Resources Log In Create Account Local accounts forglobal business. Join us at Afrie\" (using spreadsheet rows instead, if any)",
-   "last_success": "2026-12-21",
-   "carried_over": true
+   "jobs": 2,
+   "ok": true,
+   "error": "",
+   "last_success": "2026-12-26"
   },
   {
    "company": "Ellis",
@@ -2919,7 +2931,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Emerge Career",
@@ -2927,7 +2939,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Heru",
@@ -2935,7 +2947,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Measured",
@@ -2943,7 +2955,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "OnTop",
@@ -2951,7 +2963,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Zoe Financial",
@@ -2959,7 +2971,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Bankjoy",
@@ -2967,7 +2979,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Blissway",
@@ -2975,7 +2987,7 @@
    "jobs": 9,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Cityblock Health",
@@ -2983,7 +2995,7 @@
    "jobs": 36,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Daybreak Health",
@@ -2991,7 +3003,7 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Eight Sleep",
@@ -2999,7 +3011,7 @@
    "jobs": 33,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Finix",
@@ -3007,7 +3019,7 @@
    "jobs": 23,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "FlutterFlow",
@@ -3015,7 +3027,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "LoanWell",
@@ -3023,7 +3035,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "OutRival",
@@ -3031,7 +3043,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Paystand",
@@ -3039,7 +3051,7 @@
    "jobs": 17,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "QuickNode",
@@ -3047,7 +3059,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Squire",
@@ -3055,7 +3067,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Tabz",
@@ -3063,7 +3075,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Vitable",
@@ -3071,7 +3083,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-25"
+   "last_success": "2026-12-26"
   },
   {
    "company": "Atomic",
