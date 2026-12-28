@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T14:25:46Z",
- "job_count": 224,
+ "updated": "2026-12-28T14:25:02Z",
+ "job_count": 222,
  "company_count": 23,
  "jobs": [
   {
@@ -754,19 +754,6 @@
    "team": "",
    "function": "Other",
    "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/Greensboro-Hub-NC/Perinatal-Community-Health-Partner_R-1718",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
-   "title": "Pod Provider (MD/DO)",
-   "location": "OH - Remote",
-   "workplace": "Remote",
-   "team": "",
-   "function": "Other",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/OH---Remote/Pod-Provider--MD-DO-_R-1612",
    "posted": "",
    "source": "workday"
   },
@@ -1828,11 +1815,11 @@
    "website": "https://www.emergecareer.com/",
    "sector": "People Ops",
    "title": "Founding Government Affairs",
-   "location": "New York, NY, US",
-   "workplace": "",
+   "location": "New York, NY, US / Remote (TX, US; Los Angeles, CA, US)",
+   "workplace": "Remote",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://www.ycombinator.com/companies/emerge-career/jobs/yJRv8D6-founding-government-affairs",
+   "url": "https://www.ycombinator.com/companies/emerge-career/jobs/7GLWlVj-founding-government-affairs",
    "posted": "",
    "source": "scrape"
   },
@@ -1840,25 +1827,12 @@
    "company": "Emerge Career",
    "website": "https://www.emergecareer.com/",
    "sector": "People Ops",
-   "title": "Founding Media Producer (Social Media)",
-   "location": "New York, NY, US",
-   "workplace": "",
-   "team": "Marketing",
-   "function": "Marketing",
-   "url": "https://www.ycombinator.com/companies/emerge-career/jobs/QJ9SXwF-founding-media-producer-social-media",
-   "posted": "",
-   "source": "scrape"
-  },
-  {
-   "company": "Emerge Career",
-   "website": "https://www.emergecareer.com/",
-   "sector": "People Ops",
-   "title": "Founding Public Sector Account Executive",
-   "location": "New York, NY, US",
-   "workplace": "",
+   "title": "Founding Government Sales",
+   "location": "New York, NY, US / Remote (TX, US; Los Angeles, CA, US)",
+   "workplace": "Remote",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://www.ycombinator.com/companies/emerge-career/jobs/w2sUNPT-founding-public-sector-account-executive",
+   "url": "https://www.ycombinator.com/companies/emerge-career/jobs/s3Ru3i3-founding-government-sales",
    "posted": "",
    "source": "scrape"
   },
@@ -2923,7 +2897,7 @@
    "jobs": 2,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Ellis",
@@ -2931,15 +2905,15 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Emerge Career",
    "source": "scrape",
-   "jobs": 4,
+   "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Heru",
@@ -2947,7 +2921,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Measured",
@@ -2955,7 +2929,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "OnTop",
@@ -2963,7 +2937,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Zoe Financial",
@@ -2971,7 +2945,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Bankjoy",
@@ -2979,7 +2953,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Blissway",
@@ -2987,16 +2961,15 @@
    "jobs": 9,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
-   "jobs": 36,
-   "ok": false,
-   "error": "RuntimeError: Browser request refused (HTTP 429)",
-   "last_success": "2026-12-26",
-   "carried_over": true
+   "jobs": 35,
+   "ok": true,
+   "error": "",
+   "last_success": "2026-12-28"
   },
   {
    "company": "Daybreak Health",
@@ -3004,7 +2977,7 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Eight Sleep",
@@ -3012,7 +2985,7 @@
    "jobs": 33,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Finix",
@@ -3020,7 +2993,7 @@
    "jobs": 23,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "FlutterFlow",
@@ -3028,7 +3001,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "LoanWell",
@@ -3036,7 +3009,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "OutRival",
@@ -3044,7 +3017,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Paystand",
@@ -3052,7 +3025,7 @@
    "jobs": 17,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "QuickNode",
@@ -3060,7 +3033,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Squire",
@@ -3068,7 +3041,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Tabz",
@@ -3076,7 +3049,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Vitable",
@@ -3084,7 +3057,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-27"
+   "last_success": "2026-12-28"
   },
   {
    "company": "Atomic",
