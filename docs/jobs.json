@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T14:25:02Z",
- "job_count": 222,
+ "updated": "2026-12-29T14:23:22Z",
+ "job_count": 220,
  "company_count": 23,
  "jobs": [
   {
@@ -429,19 +429,6 @@
    "team": "",
    "function": "Clinical",
    "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/NC---Remote/Ambulatory-Care-Clinical-Pharmacist---HYBRID---Charlotte-OR-Fayetteville_R-1730",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
-   "title": "Analytics Engineer 2",
-   "location": "USA",
-   "workplace": "",
-   "team": "",
-   "function": "Engineering",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/USA/Analytics-Engineer-2_R-1638",
    "posted": "",
    "source": "workday"
   },
@@ -1353,6 +1340,19 @@
    "function": "Marketing",
    "url": "https://jobs.ashbyhq.com/eightsleep/3d7ffbbc-b540-4773-9479-6b2f1f13c7e2",
    "posted": "2026-12-14",
+   "source": "ashby"
+  },
+  {
+   "company": "Eight Sleep",
+   "website": "https://www.eightsleep.com",
+   "sector": "People Ops",
+   "title": "Business Operations Associate (NY or SF)",
+   "location": "New York City, San Francisco",
+   "workplace": "On-site",
+   "team": "Operations",
+   "function": "Operations",
+   "url": "https://jobs.ashbyhq.com/eightsleep/2f5a8b12-155a-4208-9787-051782b8c79c",
+   "posted": "2026-12-28",
    "source": "ashby"
   },
   {
@@ -2555,32 +2555,6 @@
    "company": "Paystand",
    "website": "https://paystand.com",
    "sector": "Fintech",
-   "title": "Implementation Specialist",
-   "location": "Hermosillo, Sonora, Mexico",
-   "workplace": "",
-   "team": "",
-   "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218477003",
-   "posted": "2026-11-27",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Implementation Specialist",
-   "location": "Guadalajara, Jalisco, Mexico",
-   "workplace": "",
-   "team": "",
-   "function": "Other",
-   "url": "https://paystand.com/job-listing/?gh_jid=8040715003",
-   "posted": "2026-10-26",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
    "title": "Product Owner",
    "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
@@ -2660,11 +2634,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Technical Support Analyst",
-   "location": "Hermosillo, Sonora, Mexico",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "Support",
    "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
    "posted": "2026-11-27",
    "source": "greenhouse"
   },
@@ -2673,11 +2647,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Technical Support Analyst",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Hermosillo, Sonora, Mexico",
    "workplace": "",
    "team": "Support",
    "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
    "posted": "2026-11-27",
    "source": "greenhouse"
   },
@@ -2897,7 +2871,7 @@
    "jobs": 2,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Ellis",
@@ -2905,7 +2879,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Emerge Career",
@@ -2913,7 +2887,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Heru",
@@ -2921,7 +2895,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Measured",
@@ -2929,7 +2903,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "OnTop",
@@ -2937,7 +2911,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Zoe Financial",
@@ -2945,7 +2919,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Bankjoy",
@@ -2953,7 +2927,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Blissway",
@@ -2961,15 +2935,15 @@
    "jobs": 9,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
-   "jobs": 35,
+   "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Daybreak Health",
@@ -2977,15 +2951,15 @@
    "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Eight Sleep",
    "source": "ashby",
-   "jobs": 33,
+   "jobs": 34,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Finix",
@@ -2993,7 +2967,7 @@
    "jobs": 23,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "FlutterFlow",
@@ -3001,7 +2975,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "LoanWell",
@@ -3009,7 +2983,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "OutRival",
@@ -3017,15 +2991,15 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Paystand",
    "source": "greenhouse",
-   "jobs": 17,
+   "jobs": 15,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "QuickNode",
@@ -3033,7 +3007,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Squire",
@@ -3041,7 +3015,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Tabz",
@@ -3049,7 +3023,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Vitable",
@@ -3057,7 +3031,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "company": "Atomic",
