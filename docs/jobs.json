@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:27:23Z",
+ "updated": "2026-12-31T14:23:40Z",
  "job_count": 201,
  "company_count": 23,
  "jobs": [
@@ -528,6 +528,19 @@
    "website": "http://cityblock.com",
    "sector": "People Ops",
    "title": "Community Health Partner",
+   "location": "MA - Remote",
+   "workplace": "Remote",
+   "team": "",
+   "function": "Other",
+   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MA---Remote/Community-Health-Partner_R-1780",
+   "posted": "",
+   "source": "workday"
+  },
+  {
+   "company": "Cityblock Health",
+   "website": "http://cityblock.com",
+   "sector": "People Ops",
+   "title": "Community Health Partner",
    "location": "IL - Remote",
    "workplace": "Remote",
    "team": "",
@@ -541,50 +554,11 @@
    "website": "http://cityblock.com",
    "sector": "People Ops",
    "title": "Community Health Partner",
-   "location": "Greensboro Hub (NC)",
-   "workplace": "",
-   "team": "",
-   "function": "Other",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/Greensboro-Hub-NC/Community-Health-Partner_R-1626",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
-   "title": "Community Health Partner",
    "location": "Raleigh, NC",
    "workplace": "",
    "team": "",
    "function": "Other",
    "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/Raleigh-NC/Community-Health-Partner_R-1636",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
-   "title": "Community Health Partner - Greensboro NC",
-   "location": "Greensboro Hub (NC)",
-   "workplace": "",
-   "team": "",
-   "function": "Other",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/Greensboro-Hub-NC/Community-Health-Partner---Greensboro-NC_R-1740",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
-   "title": "Community Health Partner - Hampden County",
-   "location": "MA MIC Touchdown (MA)",
-   "workplace": "",
-   "team": "",
-   "function": "Other",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MA-MIC-Touchdown-MA/Community-Health-Partner---Hampden-County_R-1791",
    "posted": "",
    "source": "workday"
   },
@@ -735,19 +709,6 @@
    "company": "Cityblock Health",
    "website": "http://cityblock.com",
    "sector": "People Ops",
-   "title": "Principal, Workforce Innovation & People AI",
-   "location": "USA",
-   "workplace": "",
-   "team": "",
-   "function": "People",
-   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/USA/Principal--Workforce-Innovation_R-1650-1",
-   "posted": "",
-   "source": "workday"
-  },
-  {
-   "company": "Cityblock Health",
-   "website": "http://cityblock.com",
-   "sector": "People Ops",
    "title": "RN Care Manager - Hampden County",
    "location": "MA MIC Touchdown (MA)",
    "workplace": "",
@@ -793,6 +754,19 @@
    "team": "",
    "function": "Other",
    "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/Illinois-Launchpad-IL/RN-Community-Care--IL-Market--Chicago_R-1769",
+   "posted": "",
+   "source": "workday"
+  },
+  {
+   "company": "Cityblock Health",
+   "website": "http://cityblock.com",
+   "sector": "People Ops",
+   "title": "RNCM",
+   "location": "MA - Remote",
+   "workplace": "Remote",
+   "team": "",
+   "function": "Other",
+   "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/MA---Remote/RNCM_R-1779",
    "posted": "",
    "source": "workday"
   },
@@ -974,7 +948,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5333442007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5333441007",
    "posted": "2026-12-21",
    "source": "greenhouse"
   },
@@ -987,7 +961,7 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5333441007",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5333442007",
    "posted": "2026-12-21",
    "source": "greenhouse"
   },
@@ -1000,8 +974,8 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5339695007",
-   "posted": "2026-12-29",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5341227007",
+   "posted": "2026-12-30",
    "source": "greenhouse"
   },
   {
@@ -1026,8 +1000,34 @@
    "workplace": "Remote",
    "team": "Clinical",
    "function": "Clinical",
-   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5327357007",
-   "posted": "2026-12-15",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5340730007",
+   "posted": "2026-12-30",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Remote Licensed Therapist (LCSW, LMFT, LPCC) - California Telehealth",
+   "location": "Remote - California",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5340752007",
+   "posted": "2026-12-30",
+   "source": "greenhouse"
+  },
+  {
+   "company": "Daybreak Health",
+   "website": "https://www.daybreakhealth.com/",
+   "sector": "People Ops",
+   "title": "Remote Licensed Therapist (LCSW, LMFT, LPCC) - California Telehealth",
+   "location": "Remote - California",
+   "workplace": "Remote",
+   "team": "Clinical",
+   "function": "Clinical",
+   "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5339695007",
+   "posted": "2026-12-29",
    "source": "greenhouse"
   },
   {
@@ -1151,6 +1151,19 @@
    "company": "Eight Sleep",
    "website": "https://www.eightsleep.com",
    "sector": "People Ops",
+   "title": "Data Engineer",
+   "location": "San Francisco, CA or New York, NY",
+   "workplace": "",
+   "team": "Data, Analytics, Internal AI",
+   "function": "Engineering",
+   "url": "https://jobs.ashbyhq.com/eightsleep/e23f8002-ffc8-49b6-b44e-2f14f27b6159",
+   "posted": "2026-12-30",
+   "source": "ashby"
+  },
+  {
+   "company": "Eight Sleep",
+   "website": "https://www.eightsleep.com",
+   "sector": "People Ops",
    "title": "Design Intern (New York)",
    "location": "New York City",
    "workplace": "On-site",
@@ -1196,7 +1209,7 @@
    "team": "Brand & Growth",
    "function": "Engineering",
    "url": "https://jobs.ashbyhq.com/eightsleep/da0f9483-e9a5-4fb9-8867-1da6d03bf90c",
-   "posted": "2026-07-15",
+   "posted": "2026-12-31",
    "source": "ashby"
   },
   {
@@ -2244,19 +2257,6 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive – LATAM",
-   "location": "Ciudad de México",
-   "workplace": "",
-   "team": "Sales",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
-   "posted": "2026-11-25",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Account Executive – LATAM",
    "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "Sales",
@@ -2269,13 +2269,13 @@
    "company": "Paystand",
    "website": "https://paystand.com",
    "sector": "Fintech",
-   "title": "Associate Customer Success Manager",
-   "location": "Santa Cruz, California, United States",
+   "title": "Account Executive – LATAM",
+   "location": "Ciudad de México",
    "workplace": "",
-   "team": "Customer Success",
-   "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8232927003",
-   "posted": "2026-12-15",
+   "team": "Sales",
+   "function": "Sales",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
+   "posted": "2026-11-25",
    "source": "greenhouse"
   },
   {
@@ -2624,7 +2624,7 @@
    "jobs": 2,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Ellis",
@@ -2632,7 +2632,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Emerge Career",
@@ -2640,7 +2640,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Heru",
@@ -2648,7 +2648,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Measured",
@@ -2656,7 +2656,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "OnTop",
@@ -2664,7 +2664,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Zoe Financial",
@@ -2672,7 +2672,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Bankjoy",
@@ -2680,7 +2680,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Blissway",
@@ -2688,31 +2688,31 @@
    "jobs": 9,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Cityblock Health",
    "source": "workday",
-   "jobs": 31,
+   "jobs": 29,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Daybreak Health",
    "source": "greenhouse",
-   "jobs": 18,
+   "jobs": 20,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Eight Sleep",
    "source": "ashby",
-   "jobs": 34,
+   "jobs": 35,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Finix",
@@ -2720,7 +2720,7 @@
    "jobs": 23,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "FlutterFlow",
@@ -2728,7 +2728,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "LoanWell",
@@ -2736,7 +2736,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "OutRival",
@@ -2744,15 +2744,15 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Paystand",
    "source": "greenhouse",
-   "jobs": 15,
+   "jobs": 14,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "QuickNode",
@@ -2760,7 +2760,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Squire",
@@ -2768,7 +2768,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Tabz",
@@ -2776,7 +2776,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Vitable",
@@ -2784,7 +2784,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "company": "Atomic",
