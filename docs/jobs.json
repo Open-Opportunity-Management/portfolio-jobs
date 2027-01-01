@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T14:23:40Z",
- "job_count": 201,
+ "updated": "2027-01-01T14:25:24Z",
+ "job_count": 197,
  "company_count": 23,
  "jobs": [
   {
@@ -2257,11 +2257,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive – LATAM",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Ciudad de México",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
    "posted": "2026-11-25",
    "source": "greenhouse"
   },
@@ -2270,11 +2270,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive – LATAM",
-   "location": "Ciudad de México",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
    "posted": "2026-11-25",
    "source": "greenhouse"
   },
@@ -2308,19 +2308,6 @@
    "company": "Paystand",
    "website": "https://paystand.com",
    "sector": "Fintech",
-   "title": "Product Owner",
-   "location": "Guadalajara, Jalisco, Mexico",
-   "workplace": "",
-   "team": "",
-   "function": "Product",
-   "url": "https://paystand.com/job-listing/?gh_jid=8209491003",
-   "posted": "2026-12-15",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
    "title": "Sales Development Representative",
    "location": "Santa Cruz, California, United States",
    "workplace": "",
@@ -2328,19 +2315,6 @@
    "function": "Sales",
    "url": "https://paystand.com/job-listing/?gh_jid=6509422003",
    "posted": "2025-04-22",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Sales Development Representative Lead",
-   "location": "Guadalajara, Jalisco, Mexico",
-   "workplace": "",
-   "team": "",
-   "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8165060003",
-   "posted": "2026-11-04",
    "source": "greenhouse"
   },
   {
@@ -2380,32 +2354,6 @@
    "function": "Product",
    "url": "https://paystand.com/job-listing/?gh_jid=7994557003",
    "posted": "2026-09-17",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Technical Support Analyst",
-   "location": "Guadalajara, Jalisco, Mexico",
-   "workplace": "",
-   "team": "Support",
-   "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8215366003",
-   "posted": "2026-11-27",
-   "source": "greenhouse"
-  },
-  {
-   "company": "Paystand",
-   "website": "https://paystand.com",
-   "sector": "Fintech",
-   "title": "Technical Support Analyst",
-   "location": "Hermosillo, Sonora, Mexico",
-   "workplace": "",
-   "team": "Support",
-   "function": "Customer Success",
-   "url": "https://paystand.com/job-listing/?gh_jid=8218474003",
-   "posted": "2026-11-27",
    "source": "greenhouse"
   },
   {
@@ -2624,7 +2572,7 @@
    "jobs": 2,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Ellis",
@@ -2632,7 +2580,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Emerge Career",
@@ -2640,7 +2588,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Heru",
@@ -2648,7 +2596,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Measured",
@@ -2656,7 +2604,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "OnTop",
@@ -2664,7 +2612,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Zoe Financial",
@@ -2672,7 +2620,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Bankjoy",
@@ -2680,7 +2628,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Blissway",
@@ -2688,7 +2636,7 @@
    "jobs": 9,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Cityblock Health",
@@ -2696,7 +2644,7 @@
    "jobs": 29,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Daybreak Health",
@@ -2704,7 +2652,7 @@
    "jobs": 20,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Eight Sleep",
@@ -2712,7 +2660,7 @@
    "jobs": 35,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Finix",
@@ -2720,7 +2668,7 @@
    "jobs": 23,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "FlutterFlow",
@@ -2728,7 +2676,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "LoanWell",
@@ -2736,7 +2684,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "OutRival",
@@ -2744,15 +2692,15 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Paystand",
    "source": "greenhouse",
-   "jobs": 14,
+   "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "QuickNode",
@@ -2760,7 +2708,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Squire",
@@ -2768,7 +2716,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Tabz",
@@ -2776,7 +2724,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Vitable",
@@ -2784,7 +2732,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2026-12-31"
+   "last_success": "2027-01-01"
   },
   {
    "company": "Atomic",
