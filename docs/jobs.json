@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:25:24Z",
+ "updated": "2027-01-02T14:23:27Z",
  "job_count": 197,
  "company_count": 23,
  "jobs": [
@@ -2257,11 +2257,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive – LATAM",
-   "location": "Ciudad de México",
+   "location": "Guadalajara, Jalisco, Mexico",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
    "posted": "2026-11-25",
    "source": "greenhouse"
   },
@@ -2270,11 +2270,11 @@
    "website": "https://paystand.com",
    "sector": "Fintech",
    "title": "Account Executive – LATAM",
-   "location": "Guadalajara, Jalisco, Mexico",
+   "location": "Ciudad de México",
    "workplace": "",
    "team": "Sales",
    "function": "Sales",
-   "url": "https://paystand.com/job-listing/?gh_jid=8217108003",
+   "url": "https://paystand.com/job-listing/?gh_jid=8217102003",
    "posted": "2026-11-25",
    "source": "greenhouse"
   },
@@ -2572,7 +2572,7 @@
    "jobs": 2,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Ellis",
@@ -2580,7 +2580,7 @@
    "jobs": 4,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Emerge Career",
@@ -2588,7 +2588,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Heru",
@@ -2596,7 +2596,7 @@
    "jobs": 5,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Measured",
@@ -2604,7 +2604,7 @@
    "jobs": 6,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "OnTop",
@@ -2612,7 +2612,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Zoe Financial",
@@ -2620,7 +2620,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Bankjoy",
@@ -2628,7 +2628,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Blissway",
@@ -2636,7 +2636,7 @@
    "jobs": 9,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Cityblock Health",
@@ -2644,7 +2644,7 @@
    "jobs": 29,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Daybreak Health",
@@ -2652,7 +2652,7 @@
    "jobs": 20,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Eight Sleep",
@@ -2660,7 +2660,7 @@
    "jobs": 35,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Finix",
@@ -2668,7 +2668,7 @@
    "jobs": 23,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "FlutterFlow",
@@ -2676,7 +2676,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "LoanWell",
@@ -2684,7 +2684,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "OutRival",
@@ -2692,7 +2692,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Paystand",
@@ -2700,7 +2700,7 @@
    "jobs": 10,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "QuickNode",
@@ -2708,7 +2708,7 @@
    "jobs": 3,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Squire",
@@ -2716,7 +2716,7 @@
    "jobs": 0,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Tabz",
@@ -2724,7 +2724,7 @@
    "jobs": 1,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Vitable",
@@ -2732,7 +2732,7 @@
    "jobs": 7,
    "ok": true,
    "error": "",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "company": "Atomic",
